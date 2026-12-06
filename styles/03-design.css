@@ -1,0 +1,81 @@
+/* LagerPilot 2.7 – behutsames Design-Facelift, ohne Änderungen an Lagerdaten */
+:root{--lp-shadow:0 6px 22px rgba(15,43,78,.075);--lp-motion:cubic-bezier(.2,.7,.2,1)}
+header{box-shadow:0 5px 22px rgba(5,23,49,.16);position:relative;z-index:5}
+header .mark{box-shadow:0 3px 12px rgba(36,105,232,.28);border:1px solid rgba(255,255,255,.2)}
+nav{border-bottom:1px solid #e4ebf4;scrollbar-width:thin}
+nav button{border-radius:11px;transition:background-color .18s var(--lp-motion),border-color .18s var(--lp-motion),box-shadow .18s var(--lp-motion)}
+nav button:hover{border-color:#8bb3ed;background:#eef5ff!important}
+section{box-shadow:var(--lp-shadow)}
+section.active{animation:lp-page-in .23s var(--lp-motion) both}
+.card{background:linear-gradient(145deg,#fff 0%,#f7f9fd 100%);box-shadow:0 2px 10px rgba(12,43,82,.045);transition:box-shadow .2s var(--lp-motion),transform .2s var(--lp-motion),border-color .2s var(--lp-motion)}
+button{transition:transform .16s var(--lp-motion),box-shadow .16s var(--lp-motion),background-color .16s var(--lp-motion),border-color .16s var(--lp-motion)}
+button:not(:disabled):active{transform:scale(.975)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7eafff;outline-offset:2px}
+input:focus,select:focus,textarea:focus{border-color:#518ce8}
+#homeStats .card{border-color:#dce7f6}
+.lp-status-dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:5px}
+.lp-status-dot.is-active{background:#22a46e;animation:lp-pulse 2.5s ease-in-out infinite}
+.lp-status-dot.is-offline{background:#d44e51}
+.lp-status-dot.is-away{background:#e0a229}
+.lp-chart-animate{animation:lp-chart-in .8s var(--lp-motion) both}
+.lp-feedback-success{position:relative;animation:lp-feedback-in .4s var(--lp-motion) both}
+.lp-feedback-success::before{content:"✓";display:inline-grid;place-items:center;width:19px;height:19px;margin-right:7px;border-radius:50%;background:#20a36d;color:white;font-weight:800;animation:lp-check-in .35s var(--lp-motion) both}
+.lp-feedback-error{animation:lp-scan-error .24s ease-in-out}
+.lp-scan-success{animation:lp-scan-success .55s ease-out}
+@keyframes lp-pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,164,110,.28)}55%{box-shadow:0 0 0 7px rgba(34,164,110,0)}}
+@keyframes lp-page-in{from{opacity:.55;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes lp-chart-in{from{opacity:.25;transform:scale(.93) rotate(-8deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes lp-feedback-in{from{opacity:.6;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@keyframes lp-check-in{from{transform:scale(.5)}to{transform:scale(1)}}
+@keyframes lp-scan-success{0%{box-shadow:0 0 0 0 rgba(32,163,109,.55)}70%{box-shadow:0 0 0 7px rgba(32,163,109,0)}100%{box-shadow:none}}
+@keyframes lp-scan-error{0%,100%{box-shadow:none}50%{box-shadow:0 0 0 3px rgba(212,78,81,.4)}}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-2px);box-shadow:0 9px 23px rgba(12,43,82,.09);border-color:#cbdcf0}button:not(:disabled):hover{box-shadow:0 4px 12px rgba(18,70,137,.15);transform:translateY(-1px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;transform:none!important}}
+
+/* D3-B Lagerkennzahlen – nur Darstellung. Übernimmt Farben und Karten des bestehenden Designs; keine Bibliothek, keine Animation. */
+#kpi{min-width:0}
+#kpi .kpi-stand{margin:0 0 10px}
+#kpi .kpi-note{margin:10px 0}
+#kpi .kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 14px}
+#kpi .kpi-card{min-width:0;padding:12px 10px}
+#kpi .kpi-card .big{font-size:clamp(20px,5.5vw,28px);overflow-wrap:anywhere;line-height:1.15;margin:2px 0}
+#kpi .kpi-unit{font-size:13px;font-weight:600;color:#4d6178}
+#kpi .kpi-card.kpi-warn{border-color:#e0b46a;background:#fff8ec}
+#kpi .kpi-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+#kpi .kpi-chip{min-height:48px;min-width:48px;padding:8px 14px;font-size:14px;background:#fff;color:#23436c;border:1px solid #c5d3e6}
+#kpi .kpi-chip.kpi-on{background:#dceaff;border-color:#4f86d6;color:#0c2a50;font-weight:700;box-shadow:inset 0 -3px 0 #4f86d6}
+#kpi .kpi-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 10px;border:1px solid #e3eaf5;border-radius:10px;background:#fff}
+#kpi .kpi-table{width:100%;font-size:12.5px;border-collapse:collapse}
+#kpi .kpi-table th,#kpi .kpi-table td{padding:8px 7px;border-bottom:1px solid #edf1f7;text-align:left;vertical-align:top}
+#kpi .kpi-table th{font-weight:700;color:#23436c;background:#f7f9fd}
+#kpi .kpi-table .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#kpi .kpi-table tfoot th{border-top:2px solid #c5d3e6}
+#kpi .kpi-bar{display:block;height:7px;margin-top:4px;background:#e3eaf5;border-radius:4px;overflow:hidden}
+#kpi .kpi-bar>span{display:block;height:100%;background:#3478cc;border-right:2px solid #0c2a50}
+#kpi .kpi-chart{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px;margin:6px 0 14px}
+#kpi .kpi-pie{position:relative;width:150px;height:150px;flex:0 0 150px;border-radius:50%;box-shadow:inset 0 0 0 1px #0001;display:flex;align-items:center;justify-content:center}
+#kpi .kpi-pie>span{background:#fff;border-radius:50%;width:90px;height:90px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#0c2a50;font-size:17px}
+#kpi .kpi-legend{list-style:none;margin:0;padding:0;flex:1 1 200px;min-width:0;font-size:14px}
+#kpi .kpi-legend li{margin:6px 0}
+#kpi .kpi-halls{display:grid;gap:10px;margin:6px 0 14px}
+#kpi .kpi-hall{background:#f7f9fd;border:1px solid #e3eaf5;border-radius:12px;padding:10px 12px}
+#kpi .kpi-hall .kpi-pct{display:block;margin-top:4px}
+#kpi .kpi-detail{min-width:0}
+#kpi code{font-size:12px}
+@media (min-width:640px){#kpi .kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#kpi .kpi-halls{grid-template-columns:1fr 1fr}#kpi .kpi-table{font-size:13.5px}}
+@media (min-width:1000px){#kpi .kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){#kpi *{transition:none!important;animation:none!important}}
+/* D4-A0 (AUD-14): Hinweisband der Schreibsperre */
+.lp-ro-banner{position:sticky;top:0;z-index:2000;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:10px 14px;background:#fff3cd;color:#4a3400;border-bottom:2px solid #d9a400;font-size:15px;line-height:1.4;box-sizing:border-box;max-width:100%}
+.lp-ro-banner .lp-ro-text{flex:1 1 260px;min-width:0;overflow-wrap:anywhere}
+.lp-ro-stale{margin-top:4px;font-weight:600}
+.lp-ro-actions{display:flex;gap:8px;flex-wrap:wrap}
+.lp-ro-actions button{min-height:44px}
+.lp-ro-ok{background:#e3f6e8;color:#0f4a22;border-bottom-color:#2e9d4f}
+.lp-flash{animation:lpflash .9s}
+@keyframes lpflash{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 4px rgba(217,164,0,.6)}}
+@media (prefers-reduced-motion:reduce){.lp-flash{animation:none}}
+/* D4-A0.2: Sicherheitsstopp-Banner (dauerhaft bis Neuladen) */
+.lp-ro-banner.lp-halt{background:#fde8e8;color:#5c0a0a;border-bottom:2px solid #c0392b}
+.lp-ro-banner.lp-halt .lp-ro-actions button{min-height:44px}
+.lp-ro-banner.lp-halt .lp-halt-hint{margin-top:6px;font-size:13px;line-height:1.35}

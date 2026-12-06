@@ -1,0 +1,3248 @@
+{
+ "schema": 27,
+ "demoSet": {
+  "id": "musterlager-d1",
+  "version": 1,
+  "fiktiv": true,
+  "beschreibung": "Vollständig fiktives Musterlager (D1). Enthält keine echten Artikel, Kunden oder Lagerdaten."
+ },
+ "places": {
+  "H4A-3-10": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-28": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-64": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-67": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-82": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-86": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-100": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-136": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-145": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-3-154": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-1": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-10": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-26": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-73": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-86": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-92": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-100": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-109": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-4-154": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-1": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-19": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-28": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-73": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-91": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-100": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-127": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-136": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-5-154": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-29": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-33": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-39": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-56": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-57": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-74": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-9-96": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-3": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-22": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-30": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-33": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-51": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-71": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-73": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-85": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-92": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-93": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-98": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-111": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-120": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-10-155": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-16": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-19": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-28": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-37": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-46": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-55": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-73": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-130": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-15-142": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-16-46": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-16-55": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-16-73": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-16-82": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-16-114": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4A-16-127": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-1": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-3": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-28": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-38": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-39": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-55": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-57": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-64": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-65": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-74": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-110": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-118": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-119": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-136": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-145": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-155": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-2-160": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-10": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-41": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-49": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-60": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-73": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-82": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-91": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-3-111": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-1": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-10": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-28": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-37": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-38": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-55": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-56": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-64": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-75": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-84": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-100": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-118": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-123": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-136": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-4-150": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-3": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-17": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-35": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-38": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-42": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-50": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-68": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-98": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-111": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-112": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-124": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-125": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-133": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-146": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-149": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-6-158": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-3": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-4": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-20": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-24": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-50": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-74": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-86": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-88": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-89": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-103": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-110": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-116": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-119": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-129": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-139": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-7-155": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-10": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-19": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-55": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-57": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-75": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-83": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-130": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-141": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-10-156": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-10": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-11": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-34": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-47": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-56": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-57": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-66": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-100": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-112": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-129": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-134": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-11-147": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-1": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-11": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-28": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-57": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-65": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-82": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-92": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-98": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-107": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-132": {
+   "status": "free",
+   "reason": ""
+  },
+  "H4B-12-146": {
+   "status": "free",
+   "reason": ""
+  }
+ },
+ "items": [
+  {
+   "code": "LP-100001",
+   "name": "Sechskantschraube M8 × 30, verzinkt",
+   "barcode": "2990001000018",
+   "unit": "P",
+   "pack": 100,
+   "weight": 1.7,
+   "max": 120,
+   "min": 30
+  },
+  {
+   "code": "LP-100002",
+   "name": "Sechskantschraube M8 × 60, verzinkt",
+   "barcode": "2990001000025",
+   "unit": "P",
+   "pack": 50,
+   "weight": 1.55,
+   "max": 140,
+   "min": 35
+  },
+  {
+   "code": "LP-100003",
+   "name": "Sechskantschraube M10 × 40, verzinkt",
+   "barcode": "2990001000032",
+   "unit": "P",
+   "pack": 50,
+   "weight": 2.05,
+   "max": 100,
+   "min": 25
+  },
+  {
+   "code": "LP-100004",
+   "name": "Sechskantschraube M12 × 80, verzinkt",
+   "barcode": "2990001000049",
+   "unit": "P",
+   "pack": 25,
+   "weight": 2.95,
+   "max": 70,
+   "min": 15
+  },
+  {
+   "code": "LP-100005",
+   "name": "Senkkopfschraube M6 × 25, Edelstahl A2",
+   "barcode": "2990001000056",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.74,
+   "max": 250,
+   "min": 60
+  },
+  {
+   "code": "LP-100006",
+   "name": "Zylinderschraube M5 × 20, schwarz",
+   "barcode": "2990001000063",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.56,
+   "max": 350,
+   "min": 80
+  },
+  {
+   "code": "LP-100007",
+   "name": "Linsenkopfschraube M4 × 16, Edelstahl A2",
+   "barcode": "2990001000070",
+   "unit": "P",
+   "pack": 200,
+   "weight": 0.42,
+   "max": 500,
+   "min": 120
+  },
+  {
+   "code": "LP-100008",
+   "name": "Spanplattenschraube 4,0 × 40, Torx, verzinkt",
+   "barcode": "2990001000087",
+   "unit": "P",
+   "pack": 200,
+   "weight": 0.66,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100009",
+   "name": "Spanplattenschraube 5,0 × 80, Torx, verzinkt",
+   "barcode": "2990001000094",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.92,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100010",
+   "name": "Holzbauschraube 6,0 × 120, Teilgewinde",
+   "barcode": "2990001000100",
+   "unit": "P",
+   "pack": 50,
+   "weight": 1.2,
+   "max": 180,
+   "min": 45
+  },
+  {
+   "code": "LP-100011",
+   "name": "Sechskantmutter M8, verzinkt",
+   "barcode": "2990001000117",
+   "unit": "P",
+   "pack": 200,
+   "weight": 1.06,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100012",
+   "name": "Sechskantmutter M10, verzinkt",
+   "barcode": "2990001000124",
+   "unit": "P",
+   "pack": 100,
+   "weight": 1.06,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100013",
+   "name": "Sicherungsmutter M8, selbstsichernd",
+   "barcode": "2990001000131",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.61,
+   "max": 350,
+   "min": 80
+  },
+  {
+   "code": "LP-100014",
+   "name": "Flügelmutter M6, verzinkt",
+   "barcode": "2990001000148",
+   "unit": "P",
+   "pack": 50,
+   "weight": 0.425,
+   "max": 500,
+   "min": 120
+  },
+  {
+   "code": "LP-100015",
+   "name": "Unterlegscheibe M8, verzinkt",
+   "barcode": "2990001000155",
+   "unit": "P",
+   "pack": 500,
+   "weight": 0.95,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100016",
+   "name": "Unterlegscheibe M10, verzinkt",
+   "barcode": "2990001000162",
+   "unit": "P",
+   "pack": 500,
+   "weight": 1.55,
+   "max": 140,
+   "min": 35
+  },
+  {
+   "code": "LP-100017",
+   "name": "Federring M8, Edelstahl A2",
+   "barcode": "2990001000179",
+   "unit": "P",
+   "pack": 200,
+   "weight": 0.24,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100018",
+   "name": "Gewindestange M8 × 1000 mm, verzinkt",
+   "barcode": "2990001000186",
+   "unit": "P",
+   "pack": 10,
+   "weight": 3.1,
+   "max": 70,
+   "min": 15
+  },
+  {
+   "code": "LP-100019",
+   "name": "Nylondübel 8 × 40 mm",
+   "barcode": "2990001000193",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.34,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100020",
+   "name": "Nylondübel 10 × 50 mm",
+   "barcode": "2990001000209",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.63,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100021",
+   "name": "Hohlraumdübel M5, Metall",
+   "barcode": "2990001000216",
+   "unit": "P",
+   "pack": 50,
+   "weight": 0.55,
+   "max": 350,
+   "min": 80
+  },
+  {
+   "code": "LP-100022",
+   "name": "Blindniet 4,8 × 16 mm, Alu/Stahl",
+   "barcode": "2990001000223",
+   "unit": "P",
+   "pack": 250,
+   "weight": 0.35,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100023",
+   "name": "Schlagdübel 6 × 60 mm, verzinkt",
+   "barcode": "2990001000230",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.55,
+   "max": 350,
+   "min": 80
+  },
+  {
+   "code": "LP-100024",
+   "name": "Splint 3,2 × 32 mm, verzinkt",
+   "barcode": "2990001000247",
+   "unit": "P",
+   "pack": 200,
+   "weight": 0.24,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100025",
+   "name": "Rohrschelle 3/4\", verzinkt",
+   "barcode": "2990001000254",
+   "unit": "P",
+   "pack": 50,
+   "weight": 1.3,
+   "max": 160,
+   "min": 40
+  },
+  {
+   "code": "LP-100026",
+   "name": "Ringmaulschlüssel 13 mm",
+   "barcode": "2990001000261",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.12,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100027",
+   "name": "Ringmaulschlüssel 17 mm",
+   "barcode": "2990001000278",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.19,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100028",
+   "name": "Ringmaulschlüssel 19 mm",
+   "barcode": "2990001000285",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.23,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100029",
+   "name": "Gabelschlüssel 10 mm",
+   "barcode": "2990001000292",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.09,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100030",
+   "name": "Steckschlüsselsatz 1/2\", 24-teilig",
+   "barcode": "2990001000308",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 3.1,
+   "max": 25,
+   "min": 6
+  },
+  {
+   "code": "LP-100031",
+   "name": "Schraubendreher Schlitz 5,5 × 100 mm",
+   "barcode": "2990001000315",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.09,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100032",
+   "name": "Schraubendreher Kreuzschlitz PH2 × 100 mm",
+   "barcode": "2990001000322",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.1,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100033",
+   "name": "Innensechskantschlüssel 6 mm, lang",
+   "barcode": "2990001000339",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.08,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100034",
+   "name": "Seitenschneider 160 mm",
+   "barcode": "2990001000346",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.22,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100035",
+   "name": "Kombizange 180 mm",
+   "barcode": "2990001000353",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.3,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100036",
+   "name": "Wasserpumpenzange 250 mm",
+   "barcode": "2990001000360",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.38,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100037",
+   "name": "Gummihammer 500 g",
+   "barcode": "2990001000377",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.62,
+   "max": 140,
+   "min": 35
+  },
+  {
+   "code": "LP-100038",
+   "name": "Schlosserhammer 300 g",
+   "barcode": "2990001000384",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.45,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100039",
+   "name": "Messschieber 150 mm, Edelstahl",
+   "barcode": "2990001000391",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.17,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100040",
+   "name": "Cuttermesser 18 mm",
+   "barcode": "2990001000407",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.08,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100041",
+   "name": "Maßband 5 m",
+   "barcode": "2990001000414",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.21,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100042",
+   "name": "Trennscheibe Metall 125 × 1,0 mm",
+   "barcode": "2990001000421",
+   "unit": "P",
+   "pack": 25,
+   "weight": 0.875,
+   "max": 100,
+   "min": 25
+  },
+  {
+   "code": "LP-100043",
+   "name": "Schleifpapier Korn 120, 230 × 280 mm",
+   "barcode": "2990001000438",
+   "unit": "P",
+   "pack": 50,
+   "weight": 0.55,
+   "max": 160,
+   "min": 40
+  },
+  {
+   "code": "LP-100044",
+   "name": "Metallbohrer HSS 8 × 117 mm",
+   "barcode": "2990001000445",
+   "unit": "P",
+   "pack": 5,
+   "weight": 0.28,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100045",
+   "name": "Montagehandschuhe, Größe 9",
+   "barcode": "2990001000452",
+   "unit": "P",
+   "pack": 12,
+   "weight": 0.84,
+   "max": 100,
+   "min": 25
+  },
+  {
+   "code": "LP-100046",
+   "name": "Kabelbinder 200 × 4,8 mm, schwarz",
+   "barcode": "2990001000469",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.16,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100047",
+   "name": "Kabelbinder 300 × 4,8 mm, naturweiß",
+   "barcode": "2990001000476",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.24,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100048",
+   "name": "Kabelbinder 360 × 7,6 mm, schwarz",
+   "barcode": "2990001000483",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.51,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100049",
+   "name": "Aderendhülse 1,5 mm² × 8 mm, isoliert",
+   "barcode": "2990001000490",
+   "unit": "P",
+   "pack": 500,
+   "weight": 0.3,
+   "max": 500,
+   "min": 120
+  },
+  {
+   "code": "LP-100050",
+   "name": "Aderendhülse 2,5 mm² × 10 mm, isoliert",
+   "barcode": "2990001000506",
+   "unit": "P",
+   "pack": 500,
+   "weight": 0.45,
+   "max": 350,
+   "min": 80
+  },
+  {
+   "code": "LP-100051",
+   "name": "Verbindungsklemme 3-fach, 2,5 mm²",
+   "barcode": "2990001000513",
+   "unit": "P",
+   "pack": 50,
+   "weight": 0.18,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100052",
+   "name": "Verbindungsklemme 5-fach, 4 mm²",
+   "barcode": "2990001000520",
+   "unit": "P",
+   "pack": 25,
+   "weight": 0.23,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100053",
+   "name": "Installationsrohr M20, Kunststoff, 2 m",
+   "barcode": "2990001000537",
+   "unit": "P",
+   "pack": 10,
+   "weight": 2.2,
+   "max": 70,
+   "min": 15
+  },
+  {
+   "code": "LP-100054",
+   "name": "Geräteeinbaudose Ø 60 mm, tief",
+   "barcode": "2990001000544",
+   "unit": "P",
+   "pack": 20,
+   "weight": 0.48,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100055",
+   "name": "Mantelleitung 3 × 1,5 mm², 50-m-Ring",
+   "barcode": "2990001000551",
+   "unit": "P",
+   "pack": 1,
+   "weight": 5.9,
+   "max": 25,
+   "min": 6
+  },
+  {
+   "code": "LP-100056",
+   "name": "Schutzkontaktstecker 230 V, schwarz",
+   "barcode": "2990001000568",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.62,
+   "max": 250,
+   "min": 60
+  },
+  {
+   "code": "LP-100057",
+   "name": "Steckdosenleiste 6-fach, 1,5 m",
+   "barcode": "2990001000575",
+   "unit": "P",
+   "pack": 5,
+   "weight": 2.2,
+   "max": 70,
+   "min": 15
+  },
+  {
+   "code": "LP-100058",
+   "name": "Leitungsschutzschalter B16, 1-polig",
+   "barcode": "2990001000582",
+   "unit": "P",
+   "pack": 12,
+   "weight": 1.38,
+   "max": 110,
+   "min": 25
+  },
+  {
+   "code": "LP-100059",
+   "name": "Leitungsschutzschalter C20, 1-polig",
+   "barcode": "2990001000599",
+   "unit": "P",
+   "pack": 12,
+   "weight": 1.464,
+   "max": 100,
+   "min": 25
+  },
+  {
+   "code": "LP-100060",
+   "name": "Fehlerstromschutzschalter 25 A/30 mA",
+   "barcode": "2990001000605",
+   "unit": "P",
+   "pack": 4,
+   "weight": 1.32,
+   "max": 120,
+   "min": 30
+  },
+  {
+   "code": "LP-100061",
+   "name": "LED-Lampe E27, 10 W, warmweiß",
+   "barcode": "2990001000612",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.58,
+   "max": 250,
+   "min": 60
+  },
+  {
+   "code": "LP-100062",
+   "name": "LED-Röhre T8, 120 cm, 18 W",
+   "barcode": "2990001000629",
+   "unit": "P",
+   "pack": 10,
+   "weight": 1.9,
+   "max": 80,
+   "min": 20
+  },
+  {
+   "code": "LP-100063",
+   "name": "Isolierband 15 mm × 10 m, schwarz",
+   "barcode": "2990001000636",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.21,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100064",
+   "name": "Aderleitung 1,5 mm², blau, 100-m-Ring",
+   "barcode": "2990001000643",
+   "unit": "P",
+   "pack": 1,
+   "weight": 1.9,
+   "max": 80,
+   "min": 20
+  },
+  {
+   "code": "LP-100065",
+   "name": "Hutschienen-Reihenklemme 4 mm², grau",
+   "barcode": "2990001000650",
+   "unit": "P",
+   "pack": 50,
+   "weight": 1.1,
+   "max": 140,
+   "min": 35
+  },
+  {
+   "code": "LP-100066",
+   "name": "Versandkarton 400 × 300 × 200 mm",
+   "barcode": "2990001000667",
+   "unit": "P",
+   "pack": 25,
+   "weight": 9,
+   "max": 30,
+   "min": 7
+  },
+  {
+   "code": "LP-100067",
+   "name": "Versandkarton 600 × 400 × 300 mm",
+   "barcode": "2990001000674",
+   "unit": "P",
+   "pack": 10,
+   "weight": 6.4,
+   "max": 45,
+   "min": 10
+  },
+  {
+   "code": "LP-100068",
+   "name": "Versandkarton 300 × 200 × 100 mm",
+   "barcode": "2990001000681",
+   "unit": "P",
+   "pack": 50,
+   "weight": 7.25,
+   "max": 40,
+   "min": 10
+  },
+  {
+   "code": "LP-100069",
+   "name": "Faltkarton 200 × 200 × 100 mm, braun",
+   "barcode": "2990001000698",
+   "unit": "P",
+   "pack": 100,
+   "weight": 8.2,
+   "max": 35,
+   "min": 8
+  },
+  {
+   "code": "LP-100070",
+   "name": "Luftpolsterfolie 1,0 m × 100 m, Rolle",
+   "barcode": "2990001000704",
+   "unit": "P",
+   "pack": 1,
+   "weight": 4.8,
+   "max": 60,
+   "min": 15
+  },
+  {
+   "code": "LP-100071",
+   "name": "Luftpolsterbeutel 250 × 350 mm",
+   "barcode": "2990001000711",
+   "unit": "P",
+   "pack": 100,
+   "weight": 1.9,
+   "max": 150,
+   "min": 35
+  },
+  {
+   "code": "LP-100072",
+   "name": "Packpapier 80 g/m², 75 cm × 200 m, Rolle",
+   "barcode": "2990001000728",
+   "unit": "P",
+   "pack": 1,
+   "weight": 12,
+   "max": 25,
+   "min": 6
+  },
+  {
+   "code": "LP-100073",
+   "name": "Stretchfolie 500 mm × 300 m, transparent",
+   "barcode": "2990001000735",
+   "unit": "P",
+   "pack": 6,
+   "weight": 12.6,
+   "max": 20,
+   "min": 5
+  },
+  {
+   "code": "LP-100074",
+   "name": "Paketklebeband 50 mm × 66 m, braun",
+   "barcode": "2990001000742",
+   "unit": "P",
+   "pack": 36,
+   "weight": 6.84,
+   "max": 40,
+   "min": 10
+  },
+  {
+   "code": "LP-100075",
+   "name": "Paketklebeband 50 mm × 66 m, transparent",
+   "barcode": "2990001000759",
+   "unit": "P",
+   "pack": 36,
+   "weight": 6.336,
+   "max": 45,
+   "min": 10
+  },
+  {
+   "code": "LP-100076",
+   "name": "Warnklebeband „Vorsicht Glas“, 50 mm × 66 m",
+   "barcode": "2990001000766",
+   "unit": "P",
+   "pack": 36,
+   "weight": 7.38,
+   "max": 40,
+   "min": 10
+  },
+  {
+   "code": "LP-100077",
+   "name": "Verpackungschips, Sack 200 l",
+   "barcode": "2990001000773",
+   "unit": "P",
+   "pack": 5,
+   "weight": 4.4,
+   "max": 60,
+   "min": 15
+  },
+  {
+   "code": "LP-100078",
+   "name": "Umreifungsband PP 12 mm × 3000 m, Rolle",
+   "barcode": "2990001000780",
+   "unit": "P",
+   "pack": 1,
+   "weight": 8.4,
+   "max": 35,
+   "min": 8
+  },
+  {
+   "code": "LP-100079",
+   "name": "Kantenschutzwinkel Karton 35 × 35 × 3 mm, 1000 mm",
+   "barcode": "2990001000797",
+   "unit": "P",
+   "pack": 100,
+   "weight": 11.8,
+   "max": 25,
+   "min": 6
+  },
+  {
+   "code": "LP-100080",
+   "name": "Versandetiketten 100 × 150 mm, Rolle à 500",
+   "barcode": "2990001000803",
+   "unit": "P",
+   "pack": 4,
+   "weight": 2.6,
+   "max": 110,
+   "min": 25
+  },
+  {
+   "code": "LP-100081",
+   "name": "Wellpappzuschnitt 600 × 400 mm",
+   "barcode": "2990001000810",
+   "unit": "P",
+   "pack": 50,
+   "weight": 5.6,
+   "max": 50,
+   "min": 10
+  },
+  {
+   "code": "LP-100082",
+   "name": "Palettenhaube PE 1200 × 800 × 1200 mm",
+   "barcode": "2990001000827",
+   "unit": "P",
+   "pack": 50,
+   "weight": 10.25,
+   "max": 25,
+   "min": 6
+  },
+  {
+   "code": "LP-100083",
+   "name": "Dokumententasche DIN lang, selbstklebend",
+   "barcode": "2990001000834",
+   "unit": "P",
+   "pack": 250,
+   "weight": 1.25,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100084",
+   "name": "Kugellager 6204-2RS",
+   "barcode": "2990001000841",
+   "unit": "P",
+   "pack": 10,
+   "weight": 1.05,
+   "max": 110,
+   "min": 25
+  },
+  {
+   "code": "LP-100085",
+   "name": "Kugellager 6205-2RS",
+   "barcode": "2990001000858",
+   "unit": "P",
+   "pack": 10,
+   "weight": 1.28,
+   "max": 90,
+   "min": 20
+  },
+  {
+   "code": "LP-100086",
+   "name": "Kugellager 6003-2RS",
+   "barcode": "2990001000865",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.37,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100087",
+   "name": "Keilriemen SPZ 1000",
+   "barcode": "2990001000872",
+   "unit": "P",
+   "pack": 5,
+   "weight": 0.4,
+   "max": 300,
+   "min": 70
+  },
+  {
+   "code": "LP-100088",
+   "name": "Keilrippenriemen 6PK1100",
+   "barcode": "2990001000889",
+   "unit": "P",
+   "pack": 5,
+   "weight": 0.51,
+   "max": 200,
+   "min": 50
+  },
+  {
+   "code": "LP-100089",
+   "name": "Wellendichtring 25 × 40 × 7 mm",
+   "barcode": "2990001000896",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.19,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100090",
+   "name": "O-Ring 20 × 3 mm, NBR 70",
+   "barcode": "2990001000902",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.21,
+   "max": 550,
+   "min": 130
+  },
+  {
+   "code": "LP-100091",
+   "name": "Druckfeder 12 × 40 mm, Stahl",
+   "barcode": "2990001000919",
+   "unit": "P",
+   "pack": 20,
+   "weight": 0.32,
+   "max": 350,
+   "min": 80
+  },
+  {
+   "code": "LP-100092",
+   "name": "Rollenkette 08B-1, 5-m-Stück",
+   "barcode": "2990001000926",
+   "unit": "P",
+   "pack": 1,
+   "weight": 3.6,
+   "max": 30,
+   "min": 7
+  },
+  {
+   "code": "LP-100093",
+   "name": "Kettenrad 08B-1, 16 Zähne",
+   "barcode": "2990001000933",
+   "unit": "P",
+   "pack": 2,
+   "weight": 0.48,
+   "max": 250,
+   "min": 60
+  },
+  {
+   "code": "LP-100094",
+   "name": "Druckluftschlauch PU 8 × 5 mm, 50-m-Rolle",
+   "barcode": "2990001000940",
+   "unit": "P",
+   "pack": 1,
+   "weight": 2.25,
+   "max": 50,
+   "min": 10
+  },
+  {
+   "code": "LP-100095",
+   "name": "Schnellkupplung Druckluft NW 7,2",
+   "barcode": "2990001000957",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.62,
+   "max": 190,
+   "min": 45
+  },
+  {
+   "code": "LP-100096",
+   "name": "Gummipuffer M8 × 20 mm",
+   "barcode": "2990001000964",
+   "unit": "P",
+   "pack": 20,
+   "weight": 0.42,
+   "max": 250,
+   "min": 60
+  },
+  {
+   "code": "LP-100097",
+   "name": "Sicherungsring für Welle 20 mm",
+   "barcode": "2990001000971",
+   "unit": "P",
+   "pack": 100,
+   "weight": 0.14,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100098",
+   "name": "Passfeder 6 × 6 × 30 mm",
+   "barcode": "2990001000988",
+   "unit": "P",
+   "pack": 20,
+   "weight": 0.172,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100099",
+   "name": "Reinigungstuch Mikrofaser 40 × 40 cm",
+   "barcode": "2990001000995",
+   "unit": "P",
+   "pack": 10,
+   "weight": 0.62,
+   "max": 600,
+   "min": 150
+  },
+  {
+   "code": "LP-100100",
+   "name": "Putzlappen Baumwolle, weiß, Karton 10 kg",
+   "barcode": "2990001001008",
+   "unit": "P",
+   "pack": 1,
+   "weight": 10,
+   "max": 40,
+   "min": 10
+  },
+  {
+   "code": "LP-100101",
+   "name": "Industriereiniger, Kanister 5 l",
+   "barcode": "2990001001015",
+   "unit": "P",
+   "pack": 2,
+   "weight": 10.6,
+   "max": 35,
+   "min": 8
+  },
+  {
+   "code": "LP-100102",
+   "name": "Handwaschpaste, Dose 3 l",
+   "barcode": "2990001001022",
+   "unit": "P",
+   "pack": 4,
+   "weight": 13.6,
+   "max": 30,
+   "min": 7
+  },
+  {
+   "code": "LP-100103",
+   "name": "Allzweckreiniger, Flasche 1 l",
+   "barcode": "2990001001039",
+   "unit": "P",
+   "pack": 12,
+   "weight": 12.6,
+   "max": 30,
+   "min": 7
+  },
+  {
+   "code": "LP-100104",
+   "name": "Müllsäcke 120 l, Rolle à 25",
+   "barcode": "2990001001046",
+   "unit": "P",
+   "pack": 20,
+   "weight": 3.5,
+   "max": 120,
+   "min": 30
+  },
+  {
+   "code": "LP-100105",
+   "name": "Nitril-Handschuhe Größe L, Box à 100",
+   "barcode": "2990001001053",
+   "unit": "P",
+   "pack": 10,
+   "weight": 3.1,
+   "max": 130,
+   "min": 30
+  },
+  {
+   "code": "LP-100106",
+   "name": "Entfettungsspray 400 ml",
+   "barcode": "2990001001060",
+   "unit": "P",
+   "pack": 12,
+   "weight": 4.56,
+   "max": 90,
+   "min": 20
+  },
+  {
+   "code": "LP-100107",
+   "name": "Kehrbesen Kunststoff 30 cm",
+   "barcode": "2990001001077",
+   "unit": "P",
+   "pack": 6,
+   "weight": 2.52,
+   "max": 160,
+   "min": 40
+  },
+  {
+   "code": "LP-100108",
+   "name": "Ölbindemittel-Granulat, Sack 20 l",
+   "barcode": "2990001001084",
+   "unit": "P",
+   "pack": 2,
+   "weight": 17.2,
+   "max": 20,
+   "min": 5
+  }
+ ],
+ "boxes": [
+  {
+   "id": "d1000000-0000-4000-8000-000000000080",
+   "place": "H4A-3-10",
+   "code": "LP-100080",
+   "qty": 67,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000078",
+   "place": "H4A-3-28",
+   "code": "LP-100075",
+   "qty": 32,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000077",
+   "place": "H4A-3-64",
+   "code": "LP-100074",
+   "qty": 28,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000081",
+   "place": "H4A-3-67",
+   "code": "LP-100081",
+   "qty": 4,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000007e",
+   "place": "H4A-3-82",
+   "code": "LP-100079",
+   "qty": 25,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000006e",
+   "place": "H4A-3-86",
+   "code": "LP-100068",
+   "qty": 4,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000007d",
+   "place": "H4A-3-100",
+   "code": "LP-100078",
+   "qty": 16,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000074",
+   "place": "H4A-3-136",
+   "code": "LP-100072",
+   "qty": 25,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000072",
+   "place": "H4A-3-145",
+   "code": "LP-100071",
+   "qty": 150,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000070",
+   "place": "H4A-3-154",
+   "code": "LP-100070",
+   "qty": 60,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000006a",
+   "place": "H4A-4-1",
+   "code": "LP-100066",
+   "qty": 15,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000007a",
+   "place": "H4A-4-10",
+   "code": "LP-100076",
+   "qty": 40,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000006c",
+   "place": "H4A-4-26",
+   "code": "LP-100067",
+   "qty": 4,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000073",
+   "place": "H4A-4-73",
+   "code": "LP-100071",
+   "qty": 107,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000079",
+   "place": "H4A-4-86",
+   "code": "LP-100075",
+   "qty": 3,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000007b",
+   "place": "H4A-4-92",
+   "code": "LP-100076",
+   "qty": 12,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000082",
+   "place": "H4A-4-100",
+   "code": "LP-100082",
+   "qty": 25,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000006d",
+   "place": "H4A-4-109",
+   "code": "LP-100068",
+   "qty": 21,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000007f",
+   "place": "H4A-4-154",
+   "code": "LP-100079",
+   "qty": 11,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000083",
+   "place": "H4A-5-1",
+   "code": "LP-100082",
+   "qty": 18,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000075",
+   "place": "H4A-5-19",
+   "code": "LP-100072",
+   "qty": 12,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000007c",
+   "place": "H4A-5-28",
+   "code": "LP-100077",
+   "qty": 60,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000006b",
+   "place": "H4A-5-73",
+   "code": "LP-100067",
+   "qty": 27,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000071",
+   "place": "H4A-5-91",
+   "code": "LP-100070",
+   "qty": 25,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000076",
+   "place": "H4A-5-100",
+   "code": "LP-100073",
+   "qty": 10,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000069",
+   "place": "H4A-5-127",
+   "code": "LP-100066",
+   "qty": 30,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000084",
+   "place": "H4A-5-136",
+   "code": "LP-100083",
+   "qty": 134,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000006f",
+   "place": "H4A-5-154",
+   "code": "LP-100069",
+   "qty": 16,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000091",
+   "place": "H4A-9-29",
+   "code": "LP-100091",
+   "qty": 223,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000087",
+   "place": "H4A-9-33",
+   "code": "LP-100085",
+   "qty": 8,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000085",
+   "place": "H4A-9-39",
+   "code": "LP-100084",
+   "qty": 59,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000008c",
+   "place": "H4A-9-56",
+   "code": "LP-100088",
+   "qty": 200,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000099",
+   "place": "H4A-9-57",
+   "code": "LP-100098",
+   "qty": 477,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000095",
+   "place": "H4A-9-74",
+   "code": "LP-100094",
+   "qty": 39,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000008a",
+   "place": "H4A-9-96",
+   "code": "LP-100086",
+   "qty": 20,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000094",
+   "place": "H4A-10-3",
+   "code": "LP-100093",
+   "qty": 114,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000092",
+   "place": "H4A-10-22",
+   "code": "LP-100092",
+   "qty": 2,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000008e",
+   "place": "H4A-10-30",
+   "code": "LP-100089",
+   "qty": 364,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000008d",
+   "place": "H4A-10-33",
+   "code": "LP-100088",
+   "qty": 60,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000008f",
+   "place": "H4A-10-51",
+   "code": "LP-100089",
+   "qty": 70,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000086",
+   "place": "H4A-10-71",
+   "code": "LP-100084",
+   "qty": 6,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000093",
+   "place": "H4A-10-73",
+   "code": "LP-100093",
+   "qty": 250,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000098",
+   "place": "H4A-10-85",
+   "code": "LP-100097",
+   "qty": 60,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000096",
+   "place": "H4A-10-92",
+   "code": "LP-100095",
+   "qty": 190,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000008b",
+   "place": "H4A-10-93",
+   "code": "LP-100087",
+   "qty": 174,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000097",
+   "place": "H4A-10-98",
+   "code": "LP-100096",
+   "qty": 24,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000090",
+   "place": "H4A-10-111",
+   "code": "LP-100090",
+   "qty": 391,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000088",
+   "place": "H4A-10-120",
+   "code": "LP-100086",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000089",
+   "place": "H4A-10-155",
+   "code": "LP-100086",
+   "qty": 207,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a6",
+   "place": "H4A-15-16",
+   "code": "LP-100107",
+   "qty": 16,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a1",
+   "place": "H4A-15-19",
+   "code": "LP-100103",
+   "qty": 30,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000009b",
+   "place": "H4A-15-28",
+   "code": "LP-100099",
+   "qty": 400,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a7",
+   "place": "H4A-15-37",
+   "code": "LP-100108",
+   "qty": 14,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000009a",
+   "place": "H4A-15-46",
+   "code": "LP-100099",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a4",
+   "place": "H4A-15-55",
+   "code": "LP-100106",
+   "qty": 58,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000009f",
+   "place": "H4A-15-73",
+   "code": "LP-100102",
+   "qty": 30,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a5",
+   "place": "H4A-15-130",
+   "code": "LP-100106",
+   "qty": 10,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a8",
+   "place": "H4A-15-142",
+   "code": "LP-100108",
+   "qty": 2,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a2",
+   "place": "H4A-16-46",
+   "code": "LP-100104",
+   "qty": 120,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000009c",
+   "place": "H4A-16-55",
+   "code": "LP-100100",
+   "qty": 40,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000009d",
+   "place": "H4A-16-73",
+   "code": "LP-100101",
+   "qty": 35,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a0",
+   "place": "H4A-16-82",
+   "code": "LP-100102",
+   "qty": 23,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-0000000000a3",
+   "place": "H4A-16-114",
+   "code": "LP-100105",
+   "qty": 12,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000009e",
+   "place": "H4A-16-127",
+   "code": "LP-100101",
+   "qty": 23,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000000e",
+   "place": "H4B-2-1",
+   "code": "LP-100009",
+   "qty": 200,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000011",
+   "place": "H4B-2-3",
+   "code": "LP-100010",
+   "qty": 76,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000001b",
+   "place": "H4B-2-28",
+   "code": "LP-100016",
+   "qty": 116,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000026",
+   "place": "H4B-2-38",
+   "code": "LP-100024",
+   "qty": 390,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000001c",
+   "place": "H4B-2-39",
+   "code": "LP-100017",
+   "qty": 412,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000001d",
+   "place": "H4B-2-55",
+   "code": "LP-100018",
+   "qty": 70,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000018",
+   "place": "H4B-2-57",
+   "code": "LP-100014",
+   "qty": 276,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000009",
+   "place": "H4B-2-64",
+   "code": "LP-100006",
+   "qty": 251,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000021",
+   "place": "H4B-2-65",
+   "code": "LP-100021",
+   "qty": 170,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000023",
+   "place": "H4B-2-74",
+   "code": "LP-100022",
+   "qty": 273,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000005",
+   "place": "H4B-2-110",
+   "code": "LP-100004",
+   "qty": 40,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000013",
+   "place": "H4B-2-118",
+   "code": "LP-100011",
+   "qty": 121,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000008",
+   "place": "H4B-2-119",
+   "code": "LP-100005",
+   "qty": 118,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000000a",
+   "place": "H4B-2-136",
+   "code": "LP-100007",
+   "qty": 500,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000019",
+   "place": "H4B-2-145",
+   "code": "LP-100015",
+   "qty": 148,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000001f",
+   "place": "H4B-2-155",
+   "code": "LP-100019",
+   "qty": 254,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000006",
+   "place": "H4B-2-160",
+   "code": "LP-100004",
+   "qty": 6,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000012",
+   "place": "H4B-3-10",
+   "code": "LP-100011",
+   "qty": 200,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000020",
+   "place": "H4B-3-41",
+   "code": "LP-100020",
+   "qty": 28,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000000c",
+   "place": "H4B-3-49",
+   "code": "LP-100007",
+   "qty": 34,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000001a",
+   "place": "H4B-3-60",
+   "code": "LP-100015",
+   "qty": 11,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000025",
+   "place": "H4B-3-73",
+   "code": "LP-100024",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000000d",
+   "place": "H4B-3-82",
+   "code": "LP-100008",
+   "qty": 230,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000015",
+   "place": "H4B-3-91",
+   "code": "LP-100012",
+   "qty": 200,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000001",
+   "place": "H4B-3-111",
+   "code": "LP-100001",
+   "qty": 69,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000010",
+   "place": "H4B-4-1",
+   "code": "LP-100010",
+   "qty": 180,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000024",
+   "place": "H4B-4-10",
+   "code": "LP-100023",
+   "qty": 232,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000002",
+   "place": "H4B-4-28",
+   "code": "LP-100002",
+   "qty": 140,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000003",
+   "place": "H4B-4-37",
+   "code": "LP-100003",
+   "qty": 65,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000016",
+   "place": "H4B-4-38",
+   "code": "LP-100012",
+   "qty": 85,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000017",
+   "place": "H4B-4-55",
+   "code": "LP-100013",
+   "qty": 350,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000000f",
+   "place": "H4B-4-56",
+   "code": "LP-100009",
+   "qty": 126,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000001e",
+   "place": "H4B-4-64",
+   "code": "LP-100019",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000000b",
+   "place": "H4B-4-75",
+   "code": "LP-100007",
+   "qty": 268,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000028",
+   "place": "H4B-4-84",
+   "code": "LP-100025",
+   "qty": 79,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000007",
+   "place": "H4B-4-100",
+   "code": "LP-100005",
+   "qty": 250,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000022",
+   "place": "H4B-4-118",
+   "code": "LP-100022",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000014",
+   "place": "H4B-4-123",
+   "code": "LP-100011",
+   "qty": 11,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000004",
+   "place": "H4B-4-136",
+   "code": "LP-100004",
+   "qty": 70,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000027",
+   "place": "H4B-4-150",
+   "code": "LP-100024",
+   "qty": 54,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000034",
+   "place": "H4B-6-3",
+   "code": "LP-100035",
+   "qty": 172,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000043",
+   "place": "H4B-6-17",
+   "code": "LP-100042",
+   "qty": 6,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000035",
+   "place": "H4B-6-35",
+   "code": "LP-100035",
+   "qty": 20,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000002b",
+   "place": "H4B-6-38",
+   "code": "LP-100028",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000002f",
+   "place": "H4B-6-42",
+   "code": "LP-100030",
+   "qty": 8,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000003d",
+   "place": "H4B-6-50",
+   "code": "LP-100040",
+   "qty": 142,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000040",
+   "place": "H4B-6-68",
+   "code": "LP-100041",
+   "qty": 210,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000002c",
+   "place": "H4B-6-98",
+   "code": "LP-100028",
+   "qty": 103,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000044",
+   "place": "H4B-6-111",
+   "code": "LP-100043",
+   "qty": 110,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000003b",
+   "place": "H4B-6-112",
+   "code": "LP-100039",
+   "qty": 24,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000047",
+   "place": "H4B-6-124",
+   "code": "LP-100044",
+   "qty": 34,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000002d",
+   "place": "H4B-6-125",
+   "code": "LP-100029",
+   "qty": 200,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000003c",
+   "place": "H4B-6-133",
+   "code": "LP-100040",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000003f",
+   "place": "H4B-6-146",
+   "code": "LP-100041",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000042",
+   "place": "H4B-6-149",
+   "code": "LP-100042",
+   "qty": 48,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000046",
+   "place": "H4B-6-158",
+   "code": "LP-100044",
+   "qty": 132,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000002a",
+   "place": "H4B-7-3",
+   "code": "LP-100027",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000033",
+   "place": "H4B-7-4",
+   "code": "LP-100034",
+   "qty": 28,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000039",
+   "place": "H4B-7-20",
+   "code": "LP-100038",
+   "qty": 200,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000031",
+   "place": "H4B-7-24",
+   "code": "LP-100032",
+   "qty": 161,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000036",
+   "place": "H4B-7-50",
+   "code": "LP-100036",
+   "qty": 91,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000045",
+   "place": "H4B-7-74",
+   "code": "LP-100044",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000003e",
+   "place": "H4B-7-86",
+   "code": "LP-100040",
+   "qty": 35,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000029",
+   "place": "H4B-7-88",
+   "code": "LP-100026",
+   "qty": 196,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000032",
+   "place": "H4B-7-89",
+   "code": "LP-100033",
+   "qty": 142,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000030",
+   "place": "H4B-7-103",
+   "code": "LP-100031",
+   "qty": 225,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000048",
+   "place": "H4B-7-110",
+   "code": "LP-100045",
+   "qty": 73,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000038",
+   "place": "H4B-7-116",
+   "code": "LP-100037",
+   "qty": 11,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000002e",
+   "place": "H4B-7-119",
+   "code": "LP-100030",
+   "qty": 25,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000037",
+   "place": "H4B-7-129",
+   "code": "LP-100037",
+   "qty": 98,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000003a",
+   "place": "H4B-7-139",
+   "code": "LP-100039",
+   "qty": 214,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000041",
+   "place": "H4B-7-155",
+   "code": "LP-100042",
+   "qty": 100,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000063",
+   "place": "H4B-10-10",
+   "code": "LP-100062",
+   "qty": 80,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000004d",
+   "place": "H4B-10-19",
+   "code": "LP-100048",
+   "qty": 242,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000050",
+   "place": "H4B-10-55",
+   "code": "LP-100050",
+   "qty": 283,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000052",
+   "place": "H4B-10-57",
+   "code": "LP-100052",
+   "qty": 314,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000066",
+   "place": "H4B-10-75",
+   "code": "LP-100063",
+   "qty": 394,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000064",
+   "place": "H4B-10-83",
+   "code": "LP-100062",
+   "qty": 27,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000004a",
+   "place": "H4B-10-130",
+   "code": "LP-100046",
+   "qty": 308,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000005a",
+   "place": "H4B-10-141",
+   "code": "LP-100057",
+   "qty": 6,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000060",
+   "place": "H4B-10-156",
+   "code": "LP-100060",
+   "qty": 72,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000005b",
+   "place": "H4B-11-10",
+   "code": "LP-100058",
+   "qty": 110,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000061",
+   "place": "H4B-11-11",
+   "code": "LP-100061",
+   "qty": 161,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000058",
+   "place": "H4B-11-34",
+   "code": "LP-100056",
+   "qty": 15,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000005c",
+   "place": "H4B-11-47",
+   "code": "LP-100058",
+   "qty": 75,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000004c",
+   "place": "H4B-11-56",
+   "code": "LP-100047",
+   "qty": 283,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000051",
+   "place": "H4B-11-57",
+   "code": "LP-100051",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000059",
+   "place": "H4B-11-66",
+   "code": "LP-100057",
+   "qty": 45,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000065",
+   "place": "H4B-11-100",
+   "code": "LP-100063",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000068",
+   "place": "H4B-11-112",
+   "code": "LP-100065",
+   "qty": 14,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000005e",
+   "place": "H4B-11-129",
+   "code": "LP-100059",
+   "qty": 61,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000004b",
+   "place": "H4B-11-134",
+   "code": "LP-100046",
+   "qty": 31,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000056",
+   "place": "H4B-11-147",
+   "code": "LP-100055",
+   "qty": 12,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000005f",
+   "place": "H4B-12-1",
+   "code": "LP-100060",
+   "qty": 120,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000049",
+   "place": "H4B-12-11",
+   "code": "LP-100046",
+   "qty": 600,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000004e",
+   "place": "H4B-12-28",
+   "code": "LP-100049",
+   "qty": 500,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000057",
+   "place": "H4B-12-57",
+   "code": "LP-100056",
+   "qty": 169,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000067",
+   "place": "H4B-12-65",
+   "code": "LP-100064",
+   "qty": 55,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000055",
+   "place": "H4B-12-82",
+   "code": "LP-100054",
+   "qty": 300,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000054",
+   "place": "H4B-12-92",
+   "code": "LP-100053",
+   "qty": 51,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000053",
+   "place": "H4B-12-98",
+   "code": "LP-100052",
+   "qty": 59,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000005d",
+   "place": "H4B-12-107",
+   "code": "LP-100058",
+   "qty": 13,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-000000000062",
+   "place": "H4B-12-132",
+   "code": "LP-100061",
+   "qty": 27,
+   "blocked": 0
+  },
+  {
+   "id": "d1000000-0000-4000-8000-00000000004f",
+   "place": "H4B-12-146",
+   "code": "LP-100049",
+   "qty": 214,
+   "blocked": 0
+  }
+ ],
+ "history": [],
+ "inventoryLogs": [],
+ "qrMap": {},
+ "config": {
+  "shelf": 800,
+  "bay": 2000,
+  "palletMax": 1000,
+  "tare": 25
+ },
+ "legacyOrders": [],
+ "_pick": {
+  "people": [],
+  "roster": [
+   "Max",
+   "Peter",
+   "Leon"
+  ],
+  "orders": [
+   {
+    "id": "K-2001",
+    "lines": 1,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100026",
+      "name": "Ringmaulschlüssel 13 mm",
+      "place": "H4B-7-88",
+      "qty": 10,
+      "actual": 0,
+      "unitWeight": 0.12,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): eine Position, geringes Gewicht"
+   },
+   {
+    "id": "K-2002",
+    "lines": 3,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100001",
+      "name": "Sechskantschraube M8 × 30, verzinkt",
+      "place": "H4B-3-111",
+      "qty": 500,
+      "actual": 0,
+      "unitWeight": 0.017,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100084",
+      "name": "Kugellager 6204-2RS",
+      "place": "H4A-9-39",
+      "qty": 30,
+      "actual": 0,
+      "unitWeight": 0.105,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100046",
+      "name": "Kabelbinder 200 × 4,8 mm, schwarz",
+      "place": "H4B-12-11",
+      "qty": 400,
+      "actual": 0,
+      "unitWeight": 0.0016,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): drei Positionen aus Halle 4A und 4B"
+   },
+   {
+    "id": "K-2003",
+    "lines": 5,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100066",
+      "name": "Versandkarton 400 × 300 × 200 mm",
+      "place": "H4A-5-127",
+      "qty": 50,
+      "actual": 0,
+      "unitWeight": 0.36,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100067",
+      "name": "Versandkarton 600 × 400 × 300 mm",
+      "place": "H4A-5-73",
+      "qty": 20,
+      "actual": 0,
+      "unitWeight": 0.64,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100068",
+      "name": "Versandkarton 300 × 200 × 100 mm",
+      "place": "H4A-4-109",
+      "qty": 100,
+      "actual": 0,
+      "unitWeight": 0.145,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100099",
+      "name": "Reinigungstuch Mikrofaser 40 × 40 cm",
+      "place": "H4A-15-46",
+      "qty": 10,
+      "actual": 0,
+      "unitWeight": 0.062,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100100",
+      "name": "Putzlappen Baumwolle, weiß, Karton 10 kg",
+      "place": "H4A-16-55",
+      "qty": 1,
+      "actual": 0,
+      "unitWeight": 10,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): schwere Positionen, geeignet für die Gewichtskontrolle"
+   },
+   {
+    "id": "K-2004",
+    "lines": 2,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100040",
+      "name": "Cuttermesser 18 mm",
+      "place": "H4B-6-50",
+      "qty": 146,
+      "actual": 0,
+      "unitWeight": 0.08,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100028",
+      "name": "Ringmaulschlüssel 19 mm",
+      "place": "H4B-6-38",
+      "qty": 150,
+      "actual": 0,
+      "unitWeight": 0.23,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Artikel mit mehreren Entnahmeboxen, Menge größer als die Box am Auftragsplatz"
+   },
+   {
+    "id": "K-2005",
+    "lines": 8,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100002",
+      "name": "Sechskantschraube M8 × 60, verzinkt",
+      "place": "H4B-4-28",
+      "qty": 50,
+      "actual": 0,
+      "unitWeight": 0.031,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100027",
+      "name": "Ringmaulschlüssel 17 mm",
+      "place": "H4B-7-3",
+      "qty": 2,
+      "actual": 0,
+      "unitWeight": 0.19,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100047",
+      "name": "Kabelbinder 300 × 4,8 mm, naturweiß",
+      "place": "H4B-11-56",
+      "qty": 300,
+      "actual": 0,
+      "unitWeight": 0.0024,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100069",
+      "name": "Faltkarton 200 × 200 × 100 mm, braun",
+      "place": "H4A-5-154",
+      "qty": 100,
+      "actual": 0,
+      "unitWeight": 0.082,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100086",
+      "name": "Kugellager 6003-2RS",
+      "place": "H4A-10-120",
+      "qty": 20,
+      "actual": 0,
+      "unitWeight": 0.037,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100101",
+      "name": "Industriereiniger, Kanister 5 l",
+      "place": "H4A-16-73",
+      "qty": 2,
+      "actual": 0,
+      "unitWeight": 5.3,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100003",
+      "name": "Sechskantschraube M10 × 40, verzinkt",
+      "place": "H4B-4-37",
+      "qty": 150,
+      "actual": 0,
+      "unitWeight": 0.041,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100048",
+      "name": "Kabelbinder 360 × 7,6 mm, schwarz",
+      "place": "H4B-10-19",
+      "qty": 200,
+      "actual": 0,
+      "unitWeight": 0.0051,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): acht Positionen, verschiedene Warengruppen und Mengen"
+   },
+   {
+    "id": "K-2006",
+    "lines": 3,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100005",
+      "name": "Senkkopfschraube M6 × 25, Edelstahl A2",
+      "place": "H4B-4-100",
+      "qty": 800,
+      "actual": 0,
+      "unitWeight": 0.0074,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100006",
+      "name": "Zylinderschraube M5 × 20, schwarz",
+      "place": "H4B-2-64",
+      "qty": 500,
+      "actual": 0,
+      "unitWeight": 0.0056,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100007",
+      "name": "Linsenkopfschraube M4 × 16, Edelstahl A2",
+      "place": "H4B-2-136",
+      "qty": 2000,
+      "actual": 0,
+      "unitWeight": 0.0021,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Packartikel mit großem Packungsinhalt, Mengen in ganzen Packs"
+   }
+  ],
+  "session": "",
+  "packagingWeights": {
+   "euroPallet": 25,
+   "smallPallet": 6,
+   "largeBox": 1.5,
+   "smallBox": 0.6,
+   "updatedAt": "2026-11-17T08:00:00.000Z"
+  },
+  "testStatus": {}
+ }
+}

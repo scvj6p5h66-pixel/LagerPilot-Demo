@@ -1,0 +1,111 @@
+/* Design 3.0-B – Regalansicht, Artikelverwaltung, Auftragsverwaltung (nur Darstellung, keine Funktionsänderung).
+   Baut auf Design 3.0-A (10-design3a.css, Tokens --lp-*) auf. Portal-Modus (html.portal) und Druck bleiben unverändert. */
+
+/* ---------- gemeinsam: Formulare, Karten, Tabellen in den drei Bereichen ---------- */
+html:not(.portal) :is(#racks,#articles,#pickAdmin) label{display:block;margin:0 0 5px;font-size:12.5px;font-weight:700;color:var(--lp-navy);letter-spacing:.01em}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) :is(input,select){border:1px solid #B9C7D9;border-radius:10px;background:#fff;color:var(--lp-navy);min-height:44px;font-size:15px}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) :is(input,select):focus{outline:2px solid var(--lp-blue);outline-offset:1px;border-color:var(--lp-blue)}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) button.secondary{background:#fff;color:var(--lp-navy);border:1px solid #B9C7D9}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) button.secondary:hover{background:var(--lp-gray);border-color:var(--lp-blue)}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) button:focus-visible{outline:2px solid var(--lp-teal);outline-offset:2px}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) h3{color:var(--lp-navy);font-size:16px;margin:22px 0 10px}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) .card{border:1px solid var(--lp-line);border-radius:var(--lp-r);box-shadow:0 2px 10px rgba(11,32,64,.05);background:#fff}
+html:not(.portal) :is(#racks,#articles,#pickAdmin) .sub,html:not(.portal) :is(#racks,#articles,#pickAdmin) .muted,html:not(.portal) :is(#racks,#articles) .hint{color:#4B617C}
+
+/* ---------- B1 Regalansicht ---------- */
+html:not(.portal) #racks>.grid{padding:16px;margin:12px 0 0;background:var(--lp-gray);border:1px solid var(--lp-line);border-radius:var(--lp-r);gap:14px;align-items:start}
+html:not(.portal) #racks>.actions{margin:12px 0!important}
+html:not(.portal) #racks .lp-util{margin:6px 0 0;padding:14px 16px;background:#fff;border:1px solid var(--lp-line);border-radius:var(--lp-r);box-shadow:0 2px 10px rgba(11,32,64,.05)}
+html:not(.portal) #racks .lp-util-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;color:var(--lp-navy);font-size:15px}
+html:not(.portal) #racks .lp-util-head span{font-weight:800;color:var(--lp-blue);font-size:17px}
+html:not(.portal) #racks .lp-util-bar{display:flex;height:12px;margin:9px 0 7px;border-radius:99px;background:#DDF3E8;overflow:hidden}
+html:not(.portal) #racks .lp-util-bar i{display:block;height:100%}
+html:not(.portal) #racks .lp-util-bar .u{background:var(--lp-blue)}
+html:not(.portal) #racks .lp-util-bar .l{background:#F0A23B}
+html:not(.portal) #racks .lp-util-sub{font-size:12.5px;color:#4B617C}
+html:not(.portal) #racks .lp-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 2px 8px;font-size:12.5px;color:var(--lp-navy);font-weight:600}
+html:not(.portal) #racks .lp-legend span{display:inline-flex;align-items:center;gap:6px}
+html:not(.portal) #racks .lp-legend i{width:16px;height:16px;border-radius:4px;border:1px solid}
+html:not(.portal) #racks .lg-free{background:#e4f6e9;border-color:#8CC9A2!important}
+html:not(.portal) #racks .lg-used{background:#dceaff;border-color:#7FAEF0!important}
+html:not(.portal) #racks .lg-locked{background:#fff0db;border-color:#E0AE6A!important}
+/* Regalraster: eigener Rahmen, horizontales Scrollen nur innerhalb dieses Bereichs */
+html:not(.portal) #racks>.scroll{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:12px;background:#fff;border:1px solid var(--lp-line);border-radius:var(--lp-r);box-shadow:0 2px 10px rgba(11,32,64,.05);-webkit-overflow-scrolling:touch}
+html:not(.portal) #racks .rack{gap:6px;min-width:1080px}
+html:not(.portal) #racks .tower{gap:4px}
+html:not(.portal) #racks .towerhead{background:var(--lp-navy);color:#fff;font-weight:700;font-size:11.5px;padding:5px 0;border-radius:7px 7px 3px 3px;letter-spacing:.02em}
+html:not(.portal) #racks .slot{font-size:13px;font-weight:700;min-height:34px;border-width:1.5px;border-radius:6px;color:var(--lp-navy);background:#e4f6e9;border-color:#8CC9A2;cursor:pointer}
+html:not(.portal) #racks .slot.used{background:#dceaff;border-color:#7FAEF0;color:#0A3F8F}
+html:not(.portal) #racks .slot.locked{background:#fff0db;border-color:#E0AE6A;color:#7A3F02}
+html:not(.portal) #racks .slot.over{background:#ffe4e4;border-color:#E88282;color:#9C2020}
+html:not(.portal) #racks .slot:hover{border-color:var(--lp-blue)}
+html:not(.portal) #racks .slot.selected{outline:3px solid var(--lp-blue);outline-offset:-3px;box-shadow:0 0 0 2px #fff,0 0 0 5px var(--lp-teal)}
+html:not(.portal) #racks #simulationPanel{border:2px dashed #9B7BD7;border-radius:var(--lp-r)}
+html:not(.portal) #racks #placeDetail{padding:16px}
+
+/* ---------- B2 Artikelverwaltung ---------- */
+html:not(.portal) #articles>.grid{padding:16px;margin:12px 0 0;background:#fff;border:1px solid var(--lp-line);border-top:4px solid var(--lp-teal);border-radius:var(--lp-r);box-shadow:0 2px 10px rgba(11,32,64,.05);gap:14px;align-items:start}
+html:not(.portal) #articles #aName,html:not(.portal) #articles #aCode{font-weight:700}
+/* Neuanlage und Bearbeitung unterscheidbar: Bearbeitungsmodus färbt das Formular amber und blendet den Hinweis als Banner ein */
+html:not(.portal) #articles:has(#aModeHint:not(.hidden))>.grid{background:#FFF9EE;border-color:#F0D6A4;border-top-color:#E08A00}
+html:not(.portal) #articles #aModeHint:not(.hidden){padding:10px 14px;margin:12px 0 0;background:#FFF1D6;border:1px solid #F0D6A4;border-left:5px solid #E08A00;border-radius:10px;color:#6B3F00;font-weight:600}
+html:not(.portal) #articles #aSave{min-width:170px}
+html:not(.portal) #articles #aMessage:not(:empty){margin-top:10px}
+html:not(.portal) #articles>.scroll{border:1px solid var(--lp-line);border-radius:var(--lp-r);background:#fff;box-shadow:0 2px 10px rgba(11,32,64,.05);overflow-x:auto}
+html:not(.portal) #articles thead th{background:var(--lp-navy);color:#fff;text-align:left;position:sticky;top:0}
+html:not(.portal) #articles tbody td{border-bottom:1px solid #E6EDF5;vertical-align:middle;color:var(--lp-navy)}
+html:not(.portal) #articles tbody tr:nth-child(even) td{background:#F7F9FC}
+html:not(.portal) #articles tbody tr:hover td{background:#EAF2FE}
+html:not(.portal) #articles tbody td:first-child b{color:var(--lp-navy)}
+html:not(.portal) #articles tbody td:first-child .sub:not(.art-stock){border-radius:99px;background:#E4F1FB;color:#0A4A8F;font-weight:700}
+html:not(.portal) #articles tbody td:first-child .sub.art-stock{padding:0;background:none;color:#4B617C;font-weight:600}
+html:not(.portal) #articles tbody .tag{border-radius:99px;background:#EEF2F7;color:#4B617C;font-weight:700}
+html:not(.portal) #articles .warning,html:not(.portal) #articles .status.warning{background:#FFF1D6;border:1px solid #F0D6A4;border-left:5px solid #E08A00;color:#6B3F00;border-radius:10px;font-weight:600}
+@media (max-width:640px){
+ html:not(.portal) #articles>.grid{padding:12px}
+}
+
+/* ---------- B3 Auftragsverwaltung ---------- */
+html:not(.portal) #pickAdmin>.warning{background:#FFF1D6;border:1px solid #F0D6A4;border-left:5px solid #E08A00;color:#6B3F00;border-radius:10px;font-weight:600}
+html:not(.portal) #pickAdmin>.card{padding:18px;margin-top:14px}
+html:not(.portal) #pickAdmin>.card>h3:first-child{margin-top:0;padding-bottom:8px;border-bottom:2px solid var(--lp-gray)}
+html:not(.portal) #pickAdmin #ordCard{border-top:4px solid var(--lp-blue)}
+html:not(.portal) #pickAdmin #pkwCard{border-top:4px solid var(--lp-teal)}
+html:not(.portal) #pickAdmin #pickOverview .card,html:not(.portal) #pickAdmin #pickOverview>*{border:1px solid var(--lp-line);border-radius:var(--lp-r);background:#fff;box-shadow:0 2px 10px rgba(11,32,64,.05);border-left:5px solid var(--lp-blue)}
+html:not(.portal) #pickAdmin #pickOverview>*:nth-child(2){border-left-color:var(--lp-teal)}
+html:not(.portal) #pickAdmin #pickOverview>*:nth-child(3){border-left-color:#22A06B}
+html:not(.portal) #pickAdmin table{border-collapse:separate;border-spacing:0;width:100%}
+html:not(.portal) #pickAdmin thead th{background:var(--lp-navy);color:#fff;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;padding:10px 12px;text-align:left}
+html:not(.portal) #pickAdmin tbody td{padding:12px;border-bottom:1px solid #E6EDF5;vertical-align:top;color:var(--lp-navy)}
+html:not(.portal) #pickAdmin .scroll,html:not(.portal) #pickAdmin #pickPeople{border-radius:var(--lp-r)}
+html:not(.portal) #pickAdmin .lp-pick-orders-table tbody tr:hover td{background:#F4F8FD}
+html:not(.portal) #pickAdmin .lp-pick-orders-table td[data-label="Auftrag"] b{font-size:15px;color:var(--lp-blue)}
+/* Statusanzeige als Kennzeichen (Text bleibt unverändert) */
+html:not(.portal) #pickAdmin .lp-state{display:inline-block;padding:3px 11px;border-radius:99px;font-weight:700;font-size:12.5px;background:#EEF2F7;color:#33495F}
+html:not(.portal) #pickAdmin .lp-state[data-state="Offen"]{background:#E4F1FB;color:#0A4A8F}
+html:not(.portal) #pickAdmin .lp-state[data-state="Zugewiesen"]{background:#E3F6FA;color:#06687E}
+html:not(.portal) #pickAdmin .lp-state[data-state="In Bearbeitung"]{background:#DCEAFF;color:#0A3F8F}
+html:not(.portal) #pickAdmin .lp-state[data-state="Pausiert"]{background:#FFF1D6;color:#6B3F00}
+html:not(.portal) #pickAdmin .lp-state[data-state="Abgeschlossen"]{background:#DDF3E8;color:#0F6B43}
+html:not(.portal) #pickAdmin .lp-state[data-state="Storniert"]{background:#FDE4E4;color:#9C2020}
+/* Kommissionierfortschritt */
+html:not(.portal) #pickAdmin .lp-bar{display:block;height:8px;margin-top:7px;border-radius:99px;background:#E3EAF3;overflow:hidden;max-width:220px}
+html:not(.portal) #pickAdmin .lp-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--lp-blue),var(--lp-teal));border-radius:99px}
+/* Aktionen: eindeutig und gleichmäßig */
+html:not(.portal) #pickAdmin .lp-pick-orders-table td:last-child button{min-height:38px;padding:7px 14px;border-radius:9px;font-weight:700}
+html:not(.portal) #pickAdmin .lp-pick-orders-table td:last-child button[data-ord-cancel]{color:#B42323;border-color:#F0B5B5}
+html:not(.portal) #pickAdmin .lp-pick-orders-table td:last-child details summary{color:var(--lp-blue);font-weight:600;cursor:pointer}
+@media (max-width:899.98px){
+ html:not(.portal) #pickAdmin .lp-pick-orders-table tr{border-left:5px solid var(--lp-blue)}
+ html:not(.portal) #pickAdmin>.card{padding:14px}
+}
+
+/* Kleine Bildschirme: Tabellen in Mitarbeiterbereich kompakt halten, nichts abschneiden */
+@media (max-width:640px){
+ html:not(.portal) #pickAdmin :is(#pickRoster,#pickPeople) table{font-size:13px;table-layout:auto}
+ html:not(.portal) #pickAdmin :is(#pickRoster,#pickPeople) thead th{text-transform:none;letter-spacing:0;padding:8px 6px;font-size:12.5px}
+ html:not(.portal) #pickAdmin :is(#pickRoster,#pickPeople) tbody td{padding:8px 6px;overflow-wrap:anywhere}
+ html:not(.portal) #pickAdmin #pickRoster button{padding:6px 8px;font-size:13px;min-height:36px}
+}
+/* Leerer Scanner-Container in der Regalansicht nimmt keinen Platz ein */
+html:not(.portal) #racks .scanner:empty{min-height:0;margin:0}

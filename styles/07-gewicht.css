@@ -1,0 +1,32 @@
+/* Weight overview first: immediately visible above the picking positions */
+#picking .lp-pick-weight-panel{margin:16px 0 22px;border:2px solid #b7d3f4}
+#picking .lp-pick-weight-panel>p{line-height:1.5}
+#picking .lp-pick-weight-panel>p strong{display:inline-block;color:#0b4c8d}
+
+/* Compact weight indicator stays visible while scrolling through picking positions */
+#picking .lp-weight-sticky{position:sticky;top:60px;z-index:3;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:11px 15px;margin:12px 0 0;border:1px solid #b9d5f3;border-radius:13px;background:rgba(239,247,255,.97);box-shadow:0 5px 18px rgba(17,58,105,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#picking .lp-weight-sticky-label{font-size:13px;font-weight:750;color:#294a6e}
+#picking .lp-weight-sticky strong{grid-column:2;grid-row:1 / span 2;font-size:clamp(18px,2.6vw,24px);color:#0b4c8d;text-align:right;overflow-wrap:anywhere}
+#picking .lp-weight-sticky-meta{font-size:11px;color:#5b6e82}
+@media(max-width:700px){#picking .lp-weight-sticky{top:57px;padding:10px 12px;gap:2px 8px}#picking .lp-weight-sticky-label{font-size:12px}#picking .lp-weight-sticky strong{font-size:18px}}
+@media(max-width:360px){#picking .lp-weight-sticky{grid-template-columns:1fr}#picking .lp-weight-sticky strong{grid-column:1;grid-row:auto;text-align:left}}
+@media print{#picking .lp-weight-sticky{display:none!important}}
+/* AP6.3: Verpackungsgewichte */
+#pkwCard input{max-width:100%;box-sizing:border-box}.pkw-missing{color:#b42318}.pkw-src{display:block;font-size:13px;margin-top:4px;overflow-wrap:anywhere}.pkw-src.ok{color:#1a7f37}.pkw-src.warn{color:#b42318}
+/* AP6.4-A: Mobile Schnellgewinne */
+/* A3: Touch-Ziele mindestens 48 px (Kommissionierbereich) */
+#picking select,#picking input:not([type=checkbox]):not([type=radio]):not([type=hidden]),#picking button,#picking details.lp-hints>summary{min-height:48px;box-sizing:border-box}
+#picking input:not([type=checkbox]):not([type=radio]):not([type=hidden]),#picking select{max-width:100%}
+/* A4: Hinweise */
+#picking details.lp-hints{margin:8px 0;border:1px solid #c9d8ea;border-radius:12px;background:#f6f9fd;padding:0 12px}
+#picking details.lp-hints>summary{display:flex;align-items:center;cursor:pointer;font-weight:700;color:#294a6e}
+#picking details.lp-hints>p{margin:0 0 12px;overflow-wrap:anywhere}
+/* A1: Gewichtsleiste bleibt einzeilig in der Hoehe (Meta mit Auslassung) und Wiegen-Schritt */
+#picking .lp-weight-sticky-meta{min-width:0;overflow-wrap:anywhere}
+#picking .lp-weight-sticky>*{min-width:0}
+#picking #pickWeighStep{scroll-margin-top:130px}
+/* A2: Meldung in der Positionskarte (Symbol + Text, nicht nur Farbe) */
+#picking .lp-line-msg{margin:8px 0;padding:10px 12px;border-radius:10px;border-left:6px solid #5b6e82;background:#eef2f7;color:#1c2b3a;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+#picking .lp-line-msg.success{border-left-color:#1a7f37;background:#e8f6ec;color:#124d24}
+#picking .lp-line-msg.warning{border-left-color:#b36b00;background:#fff4e0;color:#5e3a00}
+#picking .lp-line-msg.error{border-left-color:#b42318;background:#fdecea;color:#7a1710}
