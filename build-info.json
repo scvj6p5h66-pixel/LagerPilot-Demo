@@ -1,8 +1,8 @@
 {
  "quelle": "LagerPilot-Clean (privat), Commit siehe unten",
- "branch": "feature/design-3-0-b",
- "commit": "0a2b044814f8c7c6f4e3ca493957d8e046225a8d",
- "beschriftung": "Design 3.0-B @ 0a2b044",
+ "branch": "feature/test-03-mischstellplatz",
+ "commit": "140d753ae3706879021e0553167f49bdd173ec55",
+ "beschriftung": "Design 3.0-B + TEST-03.1 @ 140d753",
  "speicherpraefix": "lagerpilot_devtest::",
- "gebaut": "2026-12-06T15:18:22.919Z"
+ "gebaut": "2026-12-07T08:32:27.310Z"
 }

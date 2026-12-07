@@ -13,7 +13,7 @@
      (verhindert Mischung aus alter Seite und neuen Dateien). */
 'use strict';
 /*LP-STAMP-BEGIN*/
-const LP_BUILD="01b59dfb5e1525e9";
+const LP_BUILD="fe79fe2aae345d9d";
 const LP_REQUIRED=["index.html","mitarbeiter.html","styles/01-basis.css","styles/02-auftraege.css","styles/03-design.css","styles/04-marke.css","styles/05-kommissionierung.css","styles/06-druck.css","styles/07-gewicht.css","styles/08-kommissionierschein.css","styles/09-mitarbeiterportal.css","styles/10-design3a.css","styles/11-design3b.css"];
 const LP_OPTIONAL=["vendor/html5-qrcode/html5-qrcode.min.js","demo/musterlager-d1.json"];
 /*LP-STAMP-END*/

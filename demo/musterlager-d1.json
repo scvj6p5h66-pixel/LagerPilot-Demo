@@ -263,6 +263,29 @@
    "status": "free",
    "reason": ""
   },
+  "H4B-1-1": {
+   "status": "fixed",
+   "reason": "Dauerhaft reservierter Mischstellplatz für Bürsten",
+   "mix": {
+    "label": "Bürsten",
+    "codes": [
+     "LP-100201",
+     "LP-100202",
+     "LP-100203",
+     "LP-100204",
+     "LP-100205",
+     "LP-100206",
+     "LP-100207",
+     "LP-100208",
+     "LP-100209",
+     "LP-100210",
+     "LP-100211",
+     "LP-100212",
+     "LP-100213"
+    ],
+    "seeded": true
+   }
+  },
   "H4B-2-1": {
    "status": "free",
    "reason": ""
@@ -1760,6 +1783,136 @@
    "weight": 17.2,
    "max": 20,
    "min": 5
+  },
+  {
+   "code": "LP-100201",
+   "name": "Bürste RB 8",
+   "barcode": "2990002000017",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.28,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100202",
+   "name": "Bürste RB 9",
+   "barcode": "2990002000024",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.32,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100203",
+   "name": "Bürste RB 10",
+   "barcode": "2990002000031",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.36,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100204",
+   "name": "Bürste RB 11",
+   "barcode": "2990002000048",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.4,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100205",
+   "name": "Bürste RB 12",
+   "barcode": "2990002000055",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.44,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100206",
+   "name": "Bürste RB 13",
+   "barcode": "2990002000062",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.48,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100207",
+   "name": "Bürste RB 14",
+   "barcode": "2990002000079",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.52,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100208",
+   "name": "Bürste RB 15",
+   "barcode": "2990002000086",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.56,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100209",
+   "name": "Bürste RB 16",
+   "barcode": "2990002000093",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.6,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100210",
+   "name": "Bürste RB 17",
+   "barcode": "2990002000109",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.64,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100211",
+   "name": "Bürste RB 18",
+   "barcode": "2990002000116",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.68,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100212",
+   "name": "Bürste RB 19",
+   "barcode": "2990002000123",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.72,
+   "max": 100,
+   "min": null
+  },
+  {
+   "code": "LP-100213",
+   "name": "Bürste RB 20",
+   "barcode": "2990002000130",
+   "unit": "STK",
+   "pack": 1,
+   "weight": 0.76,
+   "max": 100,
+   "min": null
   }
  ],
  "boxes": [
@@ -2209,6 +2362,97 @@
    "place": "H4A-16-127",
    "code": "LP-100101",
    "qty": 23,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000201",
+   "place": "H4B-1-1",
+   "code": "LP-100201",
+   "qty": 24,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000202",
+   "place": "H4B-1-1",
+   "code": "LP-100202",
+   "qty": 16,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000203",
+   "place": "H4B-1-1",
+   "code": "LP-100203",
+   "qty": 38,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000204",
+   "place": "H4B-1-1",
+   "code": "LP-100204",
+   "qty": 12,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000205",
+   "place": "H4B-1-1",
+   "code": "LP-100205",
+   "qty": 45,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000206",
+   "place": "H4B-1-1",
+   "code": "LP-100206",
+   "qty": 28,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000207",
+   "place": "H4B-1-1",
+   "code": "LP-100207",
+   "qty": 32,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000208",
+   "place": "H4B-1-1",
+   "code": "LP-100208",
+   "qty": 8,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000209",
+   "place": "H4B-1-1",
+   "code": "LP-100209",
+   "qty": 50,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000210",
+   "place": "H4B-1-1",
+   "code": "LP-100210",
+   "qty": 21,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000211",
+   "place": "H4B-1-1",
+   "code": "LP-100211",
+   "qty": 36,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000212",
+   "place": "H4B-1-1",
+   "code": "LP-100212",
+   "qty": 19,
+   "blocked": 0
+  },
+  {
+   "id": "d2000000-0000-4000-8000-000000000213",
+   "place": "H4B-1-1",
+   "code": "LP-100213",
+   "qty": 43,
    "blocked": 0
   },
   {
