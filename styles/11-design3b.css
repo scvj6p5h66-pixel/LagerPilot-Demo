@@ -137,3 +137,21 @@ html:not(.portal) #bookSuggest{margin-top:6px;padding:8px 10px;border-radius:10p
  html:not(.portal) #placeDetail .mix-actions button{flex:1}
  html:not(.portal) #placeDetail .mix-stats b{font-size:17px}
 }
+
+/* Rechtehinweis und Projektangaben (Modern Business Design; nur Anzeige) */
+.lp-rights{margin:22px 4px 4px;padding-top:12px;border-top:1px solid #dce7f6;text-align:center;font-size:12.5px;line-height:1.5;color:#4a5b73}
+.lp-rights-main{display:block;font-weight:600;color:#0b2040}
+.lp-rights-sub{display:block}
+.lp-about{margin-top:14px;border-top:1px solid #dce7f6;padding-top:6px}
+.lp-about>summary{cursor:pointer;font-weight:700;color:#0b2040;min-height:44px;display:flex;align-items:center;list-style-position:inside}
+.lp-about[open]>summary{border-bottom:2px solid #00b5d8;margin-bottom:12px}
+.lp-about-list{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:6px 14px;margin:0 0 12px}
+.lp-about-list dt{color:#4a5b73;font-size:13px}.lp-about-list dd{margin:0;color:#0b2040;font-weight:600}
+.lp-about h4{margin:14px 0 6px;color:#0064e0}
+.lp-about p{margin:6px 0}
+.lp-about-third{margin:6px 0 10px;padding-left:18px}
+.lp-about-note{font-size:12.5px}
+.lp-about-text{max-height:50vh;overflow:auto;white-space:pre-wrap;word-break:break-word;background:#f7f9fd;border:1px solid #dce7f6;border-radius:12px;padding:12px;font-size:12px;line-height:1.45;color:#183247}
+.lp-about-text.hidden{display:none}
+@media(max-width:480px){.lp-about-list{grid-template-columns:1fr}.lp-about-list dd{margin-bottom:4px}}
+@media print{.lp-about{display:none!important}}
