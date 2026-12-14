@@ -79,3 +79,11 @@ input:focus,select:focus,textarea:focus{border-color:#518ce8}
 .lp-ro-banner.lp-halt{background:#fde8e8;color:#5c0a0a;border-bottom:2px solid #c0392b}
 .lp-ro-banner.lp-halt .lp-ro-actions button{min-height:44px}
 .lp-ro-banner.lp-halt .lp-halt-hint{margin-top:6px;font-size:13px;line-height:1.35}
+
+/* Paket A · A2: Simulationsansicht im Lagerkennzahlen-Dashboard (nur Darstellung) */
+#kpi .kpi-srcs{margin-bottom:6px}
+#kpi .kpi-chip.kpi-src[disabled]{opacity:.55;cursor:not-allowed}
+#kpi .kpi-srchint{margin:0 0 12px;color:#4a5a73}
+#kpi .kpi-simbanner{display:flex;flex-direction:column;gap:4px;margin:10px 0 14px;padding:12px 14px;border:1px solid #00b5d8;border-left:6px solid #0064e0;border-radius:10px;background:#e8f7fb;color:#0b2040}
+#kpi .kpi-simbanner b{font-size:16px;letter-spacing:.02em;color:#0b2040}
+#kpi .kpi-simbanner span{font-size:13px;line-height:1.45;color:#23405f}

@@ -108,7 +108,7 @@
 #picking .lp-worker-line.lp-collapsed>:not(.lp-line-open){display:none!important}
 #picking .lp-worker-line.lp-active-line>.lp-line-open{display:none}
 #picking .lp-worker-line.lp-collapsed{padding:0;gap:0;overflow:hidden}
-#picking .lp-line-open{display:grid;gap:3px;width:100%;min-height:56px;text-align:left;padding:10px 14px;background:transparent;color:#16324f;border:0;border-radius:inherit;font:inherit;cursor:pointer}
+#picking .lp-line-open{display:grid;gap:3px;width:100%;min-height:52px;text-align:left;padding:8px 14px;background:transparent;color:#16324f;border:0;border-radius:inherit;font:inherit;cursor:pointer}
 #picking .lp-line-open>span{min-width:0;overflow-wrap:anywhere}
 #picking .lp-lo-place{font-weight:700;color:#1a5bc5}
 #picking .lp-lo-qty{font-size:14px;color:#3a4f66}

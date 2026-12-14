@@ -1,0 +1,135 @@
+/* Design 3.0-C: Mobile Arbeitsprozesse (Kommissionierung, Gewichtskontrolle, Blindinventur, Wareneingang/Ausbuchung).
+   Reine Darstellung auf Basis der Tokens aus 10-design3a.css. Keine Änderung an Buchungslogik, Datenfeldern oder DOM-Hooks.
+   Gilt für die Hauptoberfläche und das Mitarbeiterportal (Ansichten #picking, #book, #inventory); Druck ist ausgenommen.
+   Muss zuletzt eingebunden bleiben. */
+
+/* ---------- gemeinsame Bausteine ---------- */
+#picking,#book,#inventory{--c-green:#1E8E5A;--c-green-bg:#E8F6EF;--c-green-line:#8ED4B0;--c-red:#C93A3F;--c-red-bg:#FDECEC;--c-red-line:#F2B5B7}
+#picking button,#book button,#inventory button{min-height:48px}
+#picking input,#picking select,#picking textarea,#book input,#book select,#inventory input,#inventory select{min-height:48px;font-size:16px;border-radius:12px;border:1.5px solid var(--lp-line,#DCE5F0)}
+#picking input:focus-visible,#picking select:focus-visible,#picking textarea:focus-visible,#book input:focus-visible,#book select:focus-visible,#inventory input:focus-visible,#inventory select:focus-visible{outline:2px solid var(--lp-teal,#00B5D8);outline-offset:1px}
+#picking label,#book label,#inventory label{display:block;margin:12px 0 5px;font-weight:700;color:var(--lp-navy,#0B2040)}
+#picking,#book,#inventory{overflow-wrap:anywhere}
+#picking .lp-worker,#picking .card{max-width:100%}
+
+/* ---------- Kommissionierung: Auftragsübersicht ---------- */
+.c-ov{margin:2px 0 0;padding:5px 12px;border:1px solid var(--lp-line,#DCE5F0);border-radius:var(--lp-r,14px);background:#fff;box-shadow:0 1px 4px rgba(11,32,64,.06)}
+.c-ov-main{line-height:1.2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}
+.c-ov-id{font-size:16px;font-weight:800;color:var(--lp-navy,#0B2040)}
+.c-ov-status{padding:1px 10px;border-radius:999px;background:#E6F0FD;color:var(--lp-blue,#0064E0);font-weight:700;font-size:12px}
+.c-ov-prog{height:8px;margin:4px 0 1px;border-radius:4px;background:#DCE5F0;overflow:hidden}
+.c-ov-prog>span{display:block;height:100%;background:var(--c-green,#1E8E5A);border-radius:4px;transition:width .2s}
+.c-ov-meta{line-height:1.25;font-size:13px;color:#46607a}
+.c-ov-next{margin-top:4px;padding-top:4px;border-top:1px solid var(--lp-line,#DCE5F0);font-size:13px;color:#46607a}
+.c-ov-next b{color:var(--lp-navy,#0B2040)}
+.c-ov-next span{display:inline-block;margin:0 6px 0 4px;padding:1px 8px;border-radius:8px;background:var(--lp-gray,#F1F5F9);font-weight:600;color:var(--lp-navy,#0B2040)}
+/* Der Auftragsfortschritt steht in der Übersicht; der bisherige Textblock ist damit redundant */
+#pickWorker .c-ov~.lp-worker-step{display:none}
+
+/* Positionen: nächste Position hervorgehoben, erledigte grün */
+#picking .lp-worker-line{border-radius:16px}
+#picking .lp-worker-line.lp-next-line{border:2px solid var(--lp-blue,#0064E0);box-shadow:0 4px 16px rgba(0,100,224,.15)}
+#picking .lp-worker-line.done{border-color:var(--c-green-line,#8ED4B0);background:var(--c-green-bg,#E8F6EF)}
+#picking .lp-worker-line.done strong,#picking .lp-worker-line.done .lp-pick-location{color:var(--c-green,#1E8E5A)}
+#picking .lp-worker-line.done::before{content:"✓ Erledigt";display:inline-block;margin:0 0 6px;padding:3px 10px;border-radius:999px;background:var(--c-green,#1E8E5A);color:#fff;font-size:12px;font-weight:700;align-self:flex-start}
+#picking .lp-pick-location{display:inline-block;padding:6px 12px;border-radius:10px;background:#E6F0FD;color:var(--lp-blue,#0064E0);font-size:18px}
+
+/* große Scan-Schaltfläche */
+#picking .lp-pick-scan{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:64px;margin:12px 0;font-size:19px;font-weight:800;color:#fff;background:var(--lp-blue,#0064E0);border:0;border-radius:16px;box-shadow:0 4px 14px rgba(0,100,224,.35)}
+#picking .lp-pick-scan:disabled{color:#fff;background:#9DB9DD;box-shadow:none;opacity:1}
+#picking .lp-pick-scan:active:not(:disabled){transform:scale(.99)}
+
+/* Entnahmemenge: blau und editierbar */
+#picking input.lp-pick-unlocked,#picking .lp-take-input{min-height:56px;font-size:24px;font-weight:800;text-align:center;color:var(--lp-blue,#0064E0)!important;background:#EFF6FF!important;border:2px solid var(--lp-blue,#0064E0)!important}
+#picking input[disabled]{color:#5b6f86;background:var(--lp-gray,#F1F5F9)}
+#picking button[data-worker-line]:not(.secondary){min-height:56px;font-size:17px;font-weight:800;background:var(--c-green,#1E8E5A);border-color:var(--c-green,#1E8E5A);color:#fff}
+#picking button[data-worker-line].secondary{min-height:48px}
+
+/* Fortschrittsbalken der bestehenden Ansicht */
+#picking .lp-worker-progress>span{background:var(--c-green,#1E8E5A)}
+
+/* ---------- Gewichtskontrolle ---------- */
+#picking .lp-pick-weight-panel{padding:16px;border:1px solid var(--lp-line,#DCE5F0);border-radius:var(--lp-r,14px);background:#fff;box-shadow:0 1px 4px rgba(11,32,64,.06)}
+#picking .lp-pick-weight-panel h3{margin:0 0 4px;color:var(--lp-navy,#0B2040)}
+.c-wrow{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:0;padding:11px 2px;border-bottom:1px solid var(--lp-line,#DCE5F0)}
+.c-wrow>span{color:#46607a}
+.c-wrow>b,.c-wrow>strong{color:var(--lp-navy,#0B2040);font-size:18px;text-align:right}
+.c-wexp{margin-top:6px;padding:14px;border:0;border-radius:12px;background:#E6F0FD}
+.c-wexp>strong{color:var(--lp-blue,#0064E0);font-size:22px}
+.c-wres{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin:14px 0;padding:14px;border:2px solid var(--lp-line,#DCE5F0);border-radius:12px}
+.c-wres>span{font-weight:700;color:var(--lp-navy,#0B2040)}
+.c-wres>strong{font-size:17px}
+.c-wres.c-wok{border-color:var(--c-green,#1E8E5A);background:var(--c-green-bg,#E8F6EF)}.c-wres.c-wok>strong{color:var(--c-green,#1E8E5A)}
+.c-wres.c-wbad{border-color:var(--c-red,#C93A3F);background:var(--c-red-bg,#FDECEC)}.c-wres.c-wbad>strong{color:var(--c-red,#C93A3F)}
+.c-wres.c-wnone{background:var(--lp-gray,#F1F5F9)}.c-wres.c-wnone>strong{color:#46607a}
+#picking .lp-pick-weight-panel .lp-pick-qty{grid-template-columns:repeat(2,minmax(0,1fr))}
+#picking .lp-weight-sticky{border-radius:12px}
+
+/* ---------- Wareneingang / Ausbuchung ---------- */
+.c-info{margin:10px 0 0;padding:12px 14px;border:1px solid var(--lp-line,#DCE5F0);border-left:4px solid var(--lp-teal,#00B5D8);border-radius:12px;background:#fff}
+.c-info-code{font-size:13px;font-weight:700;color:var(--lp-blue,#0064E0);letter-spacing:.02em}
+.c-info-name{margin:2px 0 8px;font-size:17px;font-weight:800;color:var(--lp-navy,#0B2040)}
+.c-info-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:6px 0;border-top:1px solid var(--lp-gray,#F1F5F9);font-size:14px}
+.c-info-row>span{color:#46607a}.c-info-row>b{color:var(--lp-navy,#0B2040);text-align:right}
+#book .scanner:empty,#inventory .scanner:empty,#book .status:empty,#inventory .status:empty{min-height:0;margin:0;padding:0}
+#book .status:empty,#inventory .status:empty{display:none}
+#book #bookSubmit,#inventory #invCompare,#inventory #invCommit{min-height:56px;font-size:17px;font-weight:800;border-radius:14px}
+#book [id$="Camera"],#inventory [id$="Camera"]{width:100%;margin-top:8px;justify-content:center}
+#book #bookQty,#inventory #invQty{font-size:22px;font-weight:800;text-align:center}
+
+/* ---------- Blindinventur ---------- */
+#inventory .grid>div{padding:2px 0}
+#inventory #invState,#inventory #invPackPreview{border-radius:12px}
+#inventory #invResult:not(:empty){padding:14px;border:2px solid var(--lp-line,#DCE5F0);border-radius:12px;background:#fff}
+#inventory .actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+
+/* ---------- Responsive ---------- */
+@media(max-width:640px){
+ #picking .lp-pick-qty{grid-template-columns:minmax(0,1fr)!important}
+ #picking .lp-pick-weight-panel .lp-pick-qty{grid-template-columns:minmax(0,1fr)!important}
+
+}
+@media(min-width:641px) and (max-width:1100px){
+ #picking .lp-pick-scan{max-width:520px}
+ #inventory .actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:1101px){
+ #picking .lp-pick-scan{max-width:420px}
+ #inventory .actions{grid-template-columns:repeat(3,auto);justify-content:start}
+}
+@media print{.c-ov,.c-info{display:none!important}}
+
+/* Letzte Korrektur: Waagenergebnis eindeutig grün bzw. rot (Kontrast ≥ 4,5:1 auf dem jeweiligen Hintergrund; schlägt die blaue Standardfarbe aus 07-gewicht.css) */
+#picking .lp-pick-weight-panel>p.c-wres.c-wok>strong{color:#146C43}
+#picking .lp-pick-weight-panel>p.c-wres.c-wbad>strong{color:#A61E24}
+#picking .lp-pick-weight-panel>p.c-wres.c-wnone>strong{color:#46607A}
+/* Final Development AP2: Auftragsauswahl */
+#pickWorker .c-ov-next{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#pickWorker .c-ov-pick{min-height:48px;margin:0;padding:6px 12px;border-radius:10px;font-size:14px;font-weight:700}
+/* Final Development AP4: Artikelfotos (nur im Formular und Detaildialog, nie in Listen/Druck) */
+#articles .photo-box{margin-top:12px;padding:14px 16px;border:1px solid var(--lp-line,#DCE5F0);border-radius:16px;background:#fff}
+#articles .photo-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#articles .photo-preview{width:120px;height:120px;border:1px dashed var(--lp-line,#DCE5F0);border-radius:12px;background:var(--lp-gray,#F1F5F9);display:flex;align-items:center;justify-content:center;overflow:hidden}
+#articles .photo-preview img{width:100%;height:100%;object-fit:contain}
+#articles .photo-actions{display:flex;flex-wrap:wrap;gap:8px}
+.photo-dialog{max-width:min(92vw,560px);border:1px solid var(--lp-line,#DCE5F0);border-radius:16px;padding:16px}
+.photo-dialog img{display:block;max-width:100%;max-height:60vh;margin:10px auto;border-radius:10px}
+@media print{#aPhotoBox,.photo-dialog{display:none!important}}
+
+@media(max-width:400px){header small{font-size:.66rem;letter-spacing:-.01em}}
+
+/* Rechtehinweis und "Über LagerPilot" (Modern Business Design; nur Anzeige) */
+.lp-rights{margin:22px 4px 4px;padding-top:12px;border-top:1px solid #dce7f6;text-align:center;font-size:12.5px;line-height:1.5;color:#4a5b73}
+.lp-rights-main{display:block;font-weight:600;color:#0b2040}
+.lp-rights-sub{display:block}
+.lp-about>summary{cursor:pointer;font-weight:700;color:#0b2040;min-height:44px;display:flex;align-items:center;list-style-position:inside}
+.lp-about[open]>summary{border-bottom:2px solid #00b5d8;margin-bottom:12px}
+.lp-about-list{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:6px 14px;margin:0 0 12px}
+.lp-about-list dt{color:#4a5b73;font-size:13px}.lp-about-list dd{margin:0;color:#0b2040;font-weight:600}
+.lp-about h4{margin:14px 0 6px;color:#0064e0}
+.lp-about p{margin:6px 0}
+.lp-about-third{margin:6px 0 10px;padding-left:18px}
+.lp-about-text{max-height:50vh;overflow:auto;white-space:pre-wrap;word-break:break-word;background:#f7f9fd;border:1px solid #dce7f6;border-radius:12px;padding:12px;font-size:12px;line-height:1.45;color:#183247}
+.lp-about-text.hidden{display:none}
+@media(max-width:480px){.lp-about-list{grid-template-columns:1fr}.lp-about-list dd{margin-bottom:4px}}
+@media print{.lp-about{display:none!important}}

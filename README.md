@@ -1,4 +1,3 @@
-# LagerPilot Entwicklungstest
+# LagerPilot – öffentliche Demonstrationsversion
 
-Automatisch gebaute Kopie (nicht von Hand ändern). Design 3.0-B + TEST-03.1 @ 140d753
-Browser-Speicher-Präfix: `lagerpilot_devtest::`. Siehe docs/ENTWICKLUNGSTESTSEITE.md im Quell-Repository.
+Demo mit fiktiven Daten. Rechte- und Lizenzhinweise: LICENSE und NOTICE.md.

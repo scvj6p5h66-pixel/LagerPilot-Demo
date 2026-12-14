@@ -1,8 +1,6 @@
 {
- "quelle": "LagerPilot-Clean (privat), Commit siehe unten",
- "branch": "feature/test-03-mischstellplatz",
- "commit": "140d753ae3706879021e0553167f49bdd173ec55",
- "beschriftung": "Design 3.0-B + TEST-03.1 @ 140d753",
+ "beschriftung": "LagerPilot 3.0 Demo",
  "speicherpraefix": "lagerpilot_devtest::",
- "gebaut": "2026-12-07T08:32:27.310Z"
+ "oeffentlicheDemo": true,
+ "gebaut": "2026-12-14T16:25:20.423Z"
 }

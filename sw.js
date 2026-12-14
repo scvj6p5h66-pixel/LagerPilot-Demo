@@ -13,8 +13,8 @@
      (verhindert Mischung aus alter Seite und neuen Dateien). */
 'use strict';
 /*LP-STAMP-BEGIN*/
-const LP_BUILD="cbecb274813177b2";
-const LP_REQUIRED=["index.html","mitarbeiter.html","styles/01-basis.css","styles/02-auftraege.css","styles/03-design.css","styles/04-marke.css","styles/05-kommissionierung.css","styles/06-druck.css","styles/07-gewicht.css","styles/08-kommissionierschein.css","styles/09-mitarbeiterportal.css","styles/10-design3a.css","styles/11-design3b.css"];
+const LP_BUILD="f8a224232d40002b";
+const LP_REQUIRED=["index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/apple-touch-icon.png","mitarbeiter.html","styles/01-basis.css","styles/02-auftraege.css","styles/03-design.css","styles/04-marke.css","styles/05-kommissionierung.css","styles/06-druck.css","styles/07-gewicht.css","styles/08-kommissionierschein.css","styles/09-mitarbeiterportal.css","styles/10-design3a.css","styles/11-design3b.css","styles/12-design3c.css"];
 const LP_OPTIONAL=["vendor/html5-qrcode/html5-qrcode.min.js","vendor/html5-qrcode/LICENSE","LICENSE","NOTICE.md","demo/musterlager-d1.json"];
 /*LP-STAMP-END*/
 const LP_PREFIX='lagerpilot-shell::'+self.registration.scope+'::';
