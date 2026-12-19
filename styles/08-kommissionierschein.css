@@ -102,3 +102,6 @@
 
 /* D1: Demodaten-Laden – grosse Touch-Ziele */
 #demoLoadBtn,#demoLoadBtn2{min-height:48px}
+
+/* GW-3: Kennzeichnung simulierter Abläufe auf dem Schein */
+.slip-sim{margin:6px 0;padding:6px 10px;border:2px dashed #b45309;background:#fffbeb!important;color:#78350f;font-size:10pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}

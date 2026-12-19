@@ -1790,7 +1790,7 @@
    "barcode": "2990002000017",
    "unit": "STK",
    "pack": 1,
-   "weight": 0.28,
+   "weight": 0.00005,
    "max": 100,
    "min": null
   },
@@ -1800,7 +1800,7 @@
    "barcode": "2990002000024",
    "unit": "STK",
    "pack": 1,
-   "weight": 0.32,
+   "weight": 0.00005,
    "max": 100,
    "min": null
   },
@@ -1810,7 +1810,7 @@
    "barcode": "2990002000031",
    "unit": "STK",
    "pack": 1,
-   "weight": 0.36,
+   "weight": 0.00005,
    "max": 100,
    "min": null
   },
@@ -3209,12 +3209,12 @@
     "status": "Offen",
     "items": [
      {
-      "sku": "LP-100026",
-      "name": "Ringmaulschlüssel 13 mm",
-      "place": "H4B-7-88",
-      "qty": 10,
+      "sku": "LP-100031",
+      "name": "Schraubendreher Schlitz 5,5 × 100 mm",
+      "place": "H4B-7-103",
+      "qty": 12,
       "actual": 0,
-      "unitWeight": 0.12,
+      "unitWeight": 0.09,
       "source": "manual"
      }
     ],
@@ -3222,39 +3222,70 @@
     "scannedLines": [],
     "manual": true,
     "createdAt": "2026-11-17T08:00:00.000Z",
-    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): eine Position, geringes Gewicht"
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Kleinauftrag, eine Position (Werkstatt), geringes Gewicht"
    },
    {
     "id": "K-2002",
+    "lines": 2,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100058",
+      "name": "Leitungsschutzschalter B16, 1-polig",
+      "place": "H4B-11-10",
+      "qty": 48,
+      "actual": 0,
+      "unitWeight": 0.115,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100063",
+      "name": "Isolierband 15 mm × 10 m, schwarz",
+      "place": "H4B-10-75",
+      "qty": 100,
+      "actual": 0,
+      "unitWeight": 0.021,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): zwei Packartikel Elektro, Mengen in ganzen Packs"
+   },
+   {
+    "id": "K-2003",
     "lines": 3,
     "assignee": "",
     "status": "Offen",
     "items": [
      {
-      "sku": "LP-100001",
-      "name": "Sechskantschraube M8 × 30, verzinkt",
-      "place": "H4B-3-111",
-      "qty": 500,
+      "sku": "LP-100010",
+      "name": "Holzbauschraube 6,0 × 120, Teilgewinde",
+      "place": "H4B-4-1",
+      "qty": 250,
       "actual": 0,
-      "unitWeight": 0.017,
+      "unitWeight": 0.024,
       "source": "manual"
      },
      {
-      "sku": "LP-100084",
-      "name": "Kugellager 6204-2RS",
-      "place": "H4A-9-39",
-      "qty": 30,
+      "sku": "LP-100019",
+      "name": "Nylondübel 8 × 40 mm",
+      "place": "H4B-4-64",
+      "qty": 1000,
       "actual": 0,
-      "unitWeight": 0.105,
+      "unitWeight": 0.0034,
       "source": "manual"
      },
      {
-      "sku": "LP-100046",
-      "name": "Kabelbinder 200 × 4,8 mm, schwarz",
-      "place": "H4B-12-11",
-      "qty": 400,
+      "sku": "LP-100095",
+      "name": "Schnellkupplung Druckluft NW 7,2",
+      "place": "H4A-10-92",
+      "qty": 60,
       "actual": 0,
-      "unitWeight": 0.0016,
+      "unitWeight": 0.062,
       "source": "manual"
      }
     ],
@@ -3262,10 +3293,59 @@
     "scannedLines": [],
     "manual": true,
     "createdAt": "2026-11-17T08:00:00.000Z",
-    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): drei Positionen aus Halle 4A und 4B"
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): drei Positionen aus Halle 4A und 4B (Befestigung, Dübel, Druckluft)"
    },
    {
-    "id": "K-2003",
+    "id": "K-2004",
+    "lines": 4,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100201",
+      "name": "Bürste RB 8",
+      "place": "H4B-1-1",
+      "qty": 12,
+      "actual": 0,
+      "unitWeight": 0.00005,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100202",
+      "name": "Bürste RB 9",
+      "place": "H4B-1-1",
+      "qty": 10,
+      "actual": 0,
+      "unitWeight": 0.00005,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100203",
+      "name": "Bürste RB 10",
+      "place": "H4B-1-1",
+      "qty": 20,
+      "actual": 0,
+      "unitWeight": 0.00005,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100213",
+      "name": "Bürste RB 20",
+      "place": "H4B-1-1",
+      "qty": 5,
+      "actual": 0,
+      "unitWeight": 0.76,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Bürsten vom Mischstellplatz H4B-1-1; drei kleine Bürsten mit Referenzgewicht 0,05 g je Stück (0,00005 kg), eine große Bürste"
+   },
+   {
+    "id": "K-2005",
     "lines": 5,
     "assignee": "",
     "status": "Offen",
@@ -3289,30 +3369,30 @@
       "source": "manual"
      },
      {
-      "sku": "LP-100068",
-      "name": "Versandkarton 300 × 200 × 100 mm",
-      "place": "H4A-4-109",
-      "qty": 100,
+      "sku": "LP-100074",
+      "name": "Paketklebeband 50 mm × 66 m, braun",
+      "place": "H4A-3-64",
+      "qty": 72,
       "actual": 0,
-      "unitWeight": 0.145,
+      "unitWeight": 0.19,
       "source": "manual"
      },
      {
-      "sku": "LP-100099",
-      "name": "Reinigungstuch Mikrofaser 40 × 40 cm",
-      "place": "H4A-15-46",
+      "sku": "LP-100073",
+      "name": "Stretchfolie 500 mm × 300 m, transparent",
+      "place": "H4A-5-100",
+      "qty": 12,
+      "actual": 0,
+      "unitWeight": 2.1,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100077",
+      "name": "Verpackungschips, Sack 200 l",
+      "place": "H4A-5-28",
       "qty": 10,
       "actual": 0,
-      "unitWeight": 0.062,
-      "source": "manual"
-     },
-     {
-      "sku": "LP-100100",
-      "name": "Putzlappen Baumwolle, weiß, Karton 10 kg",
-      "place": "H4A-16-55",
-      "qty": 1,
-      "actual": 0,
-      "unitWeight": 10,
+      "unitWeight": 0.88,
       "source": "manual"
      }
     ],
@@ -3320,11 +3400,163 @@
     "scannedLines": [],
     "manual": true,
     "createdAt": "2026-11-17T08:00:00.000Z",
-    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): schwere Positionen, geeignet für die Gewichtskontrolle"
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): schwere Verpackungsartikel, geeignet für die Gewichtskontrolle auf einer Palette"
    },
    {
-    "id": "K-2004",
-    "lines": 2,
+    "id": "K-2006",
+    "lines": 6,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100099",
+      "name": "Reinigungstuch Mikrofaser 40 × 40 cm",
+      "place": "H4A-15-28",
+      "qty": 20,
+      "actual": 0,
+      "unitWeight": 0.062,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100101",
+      "name": "Industriereiniger, Kanister 5 l",
+      "place": "H4A-16-73",
+      "qty": 4,
+      "actual": 0,
+      "unitWeight": 5.3,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100102",
+      "name": "Handwaschpaste, Dose 3 l",
+      "place": "H4A-15-73",
+      "qty": 8,
+      "actual": 0,
+      "unitWeight": 3.4,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100103",
+      "name": "Allzweckreiniger, Flasche 1 l",
+      "place": "H4A-15-19",
+      "qty": 24,
+      "actual": 0,
+      "unitWeight": 1.05,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100105",
+      "name": "Nitril-Handschuhe Größe L, Box à 100",
+      "place": "H4A-16-114",
+      "qty": 20,
+      "actual": 0,
+      "unitWeight": 0.31,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100108",
+      "name": "Ölbindemittel-Granulat, Sack 20 l",
+      "place": "H4A-15-37",
+      "qty": 2,
+      "actual": 0,
+      "unitWeight": 8.6,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Reinigung und Verbrauchsmaterial, sechs Positionen mit Packungsinhalten 2 bis 12"
+   },
+   {
+    "id": "K-2007",
+    "lines": 8,
+    "assignee": "",
+    "status": "Offen",
+    "items": [
+     {
+      "sku": "LP-100002",
+      "name": "Sechskantschraube M8 × 60, verzinkt",
+      "place": "H4B-4-28",
+      "qty": 100,
+      "actual": 0,
+      "unitWeight": 0.031,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100013",
+      "name": "Sicherungsmutter M8, selbstsichernd",
+      "place": "H4B-4-55",
+      "qty": 200,
+      "actual": 0,
+      "unitWeight": 0.0061,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100048",
+      "name": "Kabelbinder 360 × 7,6 mm, schwarz",
+      "place": "H4B-10-19",
+      "qty": 200,
+      "actual": 0,
+      "unitWeight": 0.0051,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100061",
+      "name": "LED-Lampe E27, 10 W, warmweiß",
+      "place": "H4B-11-11",
+      "qty": 20,
+      "actual": 0,
+      "unitWeight": 0.058,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100062",
+      "name": "LED-Röhre T8, 120 cm, 18 W",
+      "place": "H4B-10-10",
+      "qty": 10,
+      "actual": 0,
+      "unitWeight": 0.19,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100089",
+      "name": "Wellendichtring 25 × 40 × 7 mm",
+      "place": "H4A-10-30",
+      "qty": 50,
+      "actual": 0,
+      "unitWeight": 0.019,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100090",
+      "name": "O-Ring 20 × 3 mm, NBR 70",
+      "place": "H4A-10-111",
+      "qty": 200,
+      "actual": 0,
+      "unitWeight": 0.0021,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100087",
+      "name": "Keilriemen SPZ 1000",
+      "place": "H4A-10-93",
+      "qty": 10,
+      "actual": 0,
+      "unitWeight": 0.08,
+      "source": "manual"
+     }
+    ],
+    "checkedLines": [],
+    "scannedLines": [],
+    "manual": true,
+    "createdAt": "2026-11-17T08:00:00.000Z",
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Wartungs- und Elektromaterial, acht Positionen aus beiden Hallen, überwiegend kleine Stückgewichte"
+   },
+   {
+    "id": "K-2008",
+    "lines": 12,
     "assignee": "",
     "status": "Offen",
     "items": [
@@ -3345,90 +3577,95 @@
       "actual": 0,
       "unitWeight": 0.23,
       "source": "manual"
-     }
-    ],
-    "checkedLines": [],
-    "scannedLines": [],
-    "manual": true,
-    "createdAt": "2026-11-17T08:00:00.000Z",
-    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Artikel mit mehreren Entnahmeboxen, Menge größer als die Box am Auftragsplatz"
-   },
-   {
-    "id": "K-2005",
-    "lines": 8,
-    "assignee": "",
-    "status": "Offen",
-    "items": [
-     {
-      "sku": "LP-100002",
-      "name": "Sechskantschraube M8 × 60, verzinkt",
-      "place": "H4B-4-28",
-      "qty": 50,
-      "actual": 0,
-      "unitWeight": 0.031,
-      "source": "manual"
      },
      {
-      "sku": "LP-100027",
-      "name": "Ringmaulschlüssel 17 mm",
-      "place": "H4B-7-3",
-      "qty": 2,
-      "actual": 0,
-      "unitWeight": 0.19,
-      "source": "manual"
-     },
-     {
-      "sku": "LP-100047",
-      "name": "Kabelbinder 300 × 4,8 mm, naturweiß",
-      "place": "H4B-11-56",
-      "qty": 300,
-      "actual": 0,
-      "unitWeight": 0.0024,
-      "source": "manual"
-     },
-     {
-      "sku": "LP-100069",
-      "name": "Faltkarton 200 × 200 × 100 mm, braun",
-      "place": "H4A-5-154",
-      "qty": 100,
-      "actual": 0,
-      "unitWeight": 0.082,
-      "source": "manual"
-     },
-     {
-      "sku": "LP-100086",
-      "name": "Kugellager 6003-2RS",
-      "place": "H4A-10-120",
+      "sku": "LP-100035",
+      "name": "Kombizange 180 mm",
+      "place": "H4B-6-35",
       "qty": 20,
       "actual": 0,
-      "unitWeight": 0.037,
+      "unitWeight": 0.3,
       "source": "manual"
      },
      {
-      "sku": "LP-100101",
-      "name": "Industriereiniger, Kanister 5 l",
-      "place": "H4A-16-73",
-      "qty": 2,
+      "sku": "LP-100041",
+      "name": "Maßband 5 m",
+      "place": "H4B-6-68",
+      "qty": 50,
       "actual": 0,
-      "unitWeight": 5.3,
+      "unitWeight": 0.21,
       "source": "manual"
      },
      {
-      "sku": "LP-100003",
-      "name": "Sechskantschraube M10 × 40, verzinkt",
-      "place": "H4B-4-37",
-      "qty": 150,
+      "sku": "LP-100045",
+      "name": "Montagehandschuhe, Größe 9",
+      "place": "H4B-7-110",
+      "qty": 24,
       "actual": 0,
-      "unitWeight": 0.041,
+      "unitWeight": 0.07,
       "source": "manual"
      },
      {
-      "sku": "LP-100048",
-      "name": "Kabelbinder 360 × 7,6 mm, schwarz",
-      "place": "H4B-10-19",
-      "qty": 200,
+      "sku": "LP-100044",
+      "name": "Metallbohrer HSS 8 × 117 mm",
+      "place": "H4B-6-124",
+      "qty": 25,
       "actual": 0,
-      "unitWeight": 0.0051,
+      "unitWeight": 0.056,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100042",
+      "name": "Trennscheibe Metall 125 × 1,0 mm",
+      "place": "H4B-6-149",
+      "qty": 50,
+      "actual": 0,
+      "unitWeight": 0.035,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100043",
+      "name": "Schleifpapier Korn 120, 230 × 280 mm",
+      "place": "H4B-6-111",
+      "qty": 100,
+      "actual": 0,
+      "unitWeight": 0.011,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100029",
+      "name": "Gabelschlüssel 10 mm",
+      "place": "H4B-6-125",
+      "qty": 40,
+      "actual": 0,
+      "unitWeight": 0.09,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100032",
+      "name": "Schraubendreher Kreuzschlitz PH2 × 100 mm",
+      "place": "H4B-7-24",
+      "qty": 30,
+      "actual": 0,
+      "unitWeight": 0.1,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100036",
+      "name": "Wasserpumpenzange 250 mm",
+      "place": "H4B-7-50",
+      "qty": 10,
+      "actual": 0,
+      "unitWeight": 0.38,
+      "source": "manual"
+     },
+     {
+      "sku": "LP-100039",
+      "name": "Messschieber 150 mm, Edelstahl",
+      "place": "H4B-6-112",
+      "qty": 6,
+      "actual": 0,
+      "unitWeight": 0.17,
       "source": "manual"
      }
     ],
@@ -3436,47 +3673,7 @@
     "scannedLines": [],
     "manual": true,
     "createdAt": "2026-11-17T08:00:00.000Z",
-    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): acht Positionen, verschiedene Warengruppen und Mengen"
-   },
-   {
-    "id": "K-2006",
-    "lines": 3,
-    "assignee": "",
-    "status": "Offen",
-    "items": [
-     {
-      "sku": "LP-100005",
-      "name": "Senkkopfschraube M6 × 25, Edelstahl A2",
-      "place": "H4B-4-100",
-      "qty": 800,
-      "actual": 0,
-      "unitWeight": 0.0074,
-      "source": "manual"
-     },
-     {
-      "sku": "LP-100006",
-      "name": "Zylinderschraube M5 × 20, schwarz",
-      "place": "H4B-2-64",
-      "qty": 500,
-      "actual": 0,
-      "unitWeight": 0.0056,
-      "source": "manual"
-     },
-     {
-      "sku": "LP-100007",
-      "name": "Linsenkopfschraube M4 × 16, Edelstahl A2",
-      "place": "H4B-2-136",
-      "qty": 2000,
-      "actual": 0,
-      "unitWeight": 0.0021,
-      "source": "manual"
-     }
-    ],
-    "checkedLines": [],
-    "scannedLines": [],
-    "manual": true,
-    "createdAt": "2026-11-17T08:00:00.000Z",
-    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Packartikel mit großem Packungsinhalt, Mengen in ganzen Packs"
+    "internalNote": "Fiktiver Beispielauftrag (Musterlager D1): Großauftrag Werkzeug mit zwölf Positionen; Cuttermesser: Menge größer als die Box am Auftragsplatz (Entnahme aus zwei Boxen nötig)"
    }
   ],
   "session": "",

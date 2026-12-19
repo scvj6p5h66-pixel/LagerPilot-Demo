@@ -132,3 +132,10 @@
 #picking .lp-pos-overview{border:1px solid #c9d8ea;border-radius:12px;background:#f6f9fd;padding:0 10px}
 #picking .lp-pos-overview>summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font-weight:750;color:#294a6e}
 #picking .lp-pos-overview .lp-pos-chips{padding:0 0 10px}
+
+/* GW-3: Vorführmodus (Demo) */
+.lp-sim{margin-top:14px;border:2px dashed #b45309;border-radius:12px;background:#fffbeb;padding:10px 12px}
+.lp-sim summary{font-weight:800;color:#92400e;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.lp-sim-badge{margin:4px 0 8px;padding:6px 10px;border-radius:8px;background:#fde68a;color:#78350f;font-weight:700;font-size:13px}
+.lp-sim-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.lp-sim-row button{min-height:46px;flex:1 1 200px}
+.lp-sim-msg{min-height:1.4em;margin:6px 0 0;color:#78350f;font-weight:600}

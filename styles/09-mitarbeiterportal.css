@@ -71,3 +71,26 @@
 
 html.portal .adm-only{display:none}
 @media(max-width:480px){.portal .portal-hdr-actions{width:100%;justify-content:space-between;flex-wrap:nowrap}.portal-chip-sw{display:none}.portal-chip::after{content:"▾";opacity:.85}.portal-adminlink{padding:0 12px;font-size:15px}.portal-name-act{font-size:14px}}
+
+/* GW-4: Optische Mitarbeiteranmeldung (nur Demo, ?anmeldung=demo) */
+#portalSignin{display:none}
+.portal #portalLogin.signin-mode>#portalSignin{display:block}
+.portal #portalLogin.signin-mode>:not(#portalSignin){display:none!important}
+.signin{max-width:520px;margin:6px auto 18px;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(11,32,64,.22);background:#fff}
+.signin-head{display:flex;align-items:center;gap:16px;padding:22px 24px;background:linear-gradient(160deg,#0b2040,#12305f);color:#fff}
+.signin-logo{font-size:52px;letter-spacing:-5px}
+.signin-brand{display:flex;flex-direction:column;gap:3px}
+.signin-name{font-size:28px;letter-spacing:.3px;line-height:1.1}
+.signin-company{font-size:12px;letter-spacing:2px;font-weight:700;color:#9fd8e6}
+.signin-body{padding:24px 24px 18px;background:#fff;color:#0b2040}
+.signin-body h2{margin:0 0 10px;font-size:24px;color:#0b2040}
+.signin-demo{margin:0 0 16px;padding:8px 12px;border-radius:8px;background:#eef5fd;border:1px solid #cfe0f7;color:#35506f;font-size:13px;line-height:1.4}
+.signin-body label{display:block;margin:12px 0 5px;font-weight:700;font-size:14px}
+.signin-body input{display:block;width:100%;min-height:50px;padding:10px 12px;font-size:16px;border:1.5px solid #b8c9de;border-radius:10px;background:#fff;color:#0b2040;box-sizing:border-box}
+.signin-body input:focus{outline:3px solid #7fb2f0;outline-offset:1px;border-color:#2563b8}
+#signinBtn{display:block;width:100%;min-height:52px;margin-top:20px;border:0;border-radius:10px;background:#1f6fd1;color:#fff;font-size:17px;font-weight:800;cursor:pointer}
+#signinBtn:hover{background:#1a5fb4}#signinBtn:focus-visible{outline:3px solid #7fb2f0;outline-offset:2px}
+.signin-foot{margin:16px 0 0;text-align:center;font-size:12px;color:#5b7088}
+.mt-signin-link{display:block;margin:12px 2px 0;padding:10px 12px;min-height:44px;box-sizing:border-box;border-radius:10px;border:1.5px dashed #9bb7dc;color:#0b3d7a;font-weight:700;text-decoration:none;font-size:14px}
+@media (min-width:900px){.signin{max-width:560px;margin-top:28px}.signin-head{padding:28px 32px}.signin-body{padding:30px 32px 22px}}
+@media (max-width:380px){.signin-head{padding:16px}.signin-logo{font-size:42px}.signin-name{font-size:23px}.signin-body{padding:18px 16px 14px}}
